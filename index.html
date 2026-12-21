@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balci Haustechnik – Sanitär & Heizung in Embrach / Zürich</title>
+<meta name="description" content="Balci Haustechnik aus Embrach baut Heizungsanlagen mit Wärmepumpe, Pufferspeicher und Boiler – und repariert Sanitär und Heizung. Jetzt Offerte holen.">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="fonts/bricolage-grotesque/latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="menu.css">
+<script src="menu.js" defer></script>
+<style>
+:root {
+  /* Farben aus Material und Licht: Kupferrohr, Messingventil, Heizwasser, warmes Papier */
+  --bg: #f5efe6;
+  --surface: #fffaf3;
+  --ink: #16171c;
+  --soft: #575960;
+  --line: #e4d9c8;
+  --petrol: #1f2548;
+  --night: #0c1322;
+  --deep: #121b30;
+  --copper: #e8650f;
+  --copper-ink: #b44c08;
+  --copper-light: #ff9a55;
+  --brass: #d9a441;
+  --water-deep: #0f3a44;
+  --water: #3f8fd6;
+  --sand: #efe1cb;
+  --hot: #f0782a;
+  --cold: #4a9be0;
+  --vl: #ef4a3c;
+  --rl: #4a9be0;
+  --kw: #3fc070;
+  --zirk: #f2a33a;
+  --paper-on-dark: #f6f1e9;
+  --muted-on-dark: #b8bdcc;
+  --font: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --display: "Bricolage Grotesque", "Figtree", system-ui, sans-serif;
+  --wrap: min(1240px, 100% - 2 * clamp(1.25rem, 4vw, 3.5rem));
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+}
+img, svg { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; letter-spacing: -0.035em; line-height: 1.02; margin: 0; text-wrap: balance; font-optical-sizing: auto; }
+h3 { letter-spacing: -0.02em; }
+h2 { font-size: clamp(2rem, 1.2rem + 3vw, 3.75rem); }
+h3 { font-size: clamp(1.25rem, 1.05rem + .6vw, 1.6rem); line-height: 1.2; }
+p { margin: 0; }
+.wrap { inline-size: var(--wrap); margin-inline: auto; }
+.lead { font-size: clamp(1.125rem, 1rem + .4vw, 1.35rem); color: var(--soft); max-inline-size: 46ch; }
+.visually-hidden { position: absolute !important; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+:focus-visible { outline: 3px solid var(--copper); outline-offset: 3px; border-radius: 4px; }
+
+/* Buttons */
+.ts-button {
+  font-family: var(--font);
+  display: inline-flex; align-items: center; justify-content: center; gap: .55rem;
+  min-block-size: 3rem; padding: .7rem 1.35rem;
+  border: 0; border-radius: 999px;
+  font: 600 1.0625rem/1.2 var(--font);
+  text-decoration: none; cursor: pointer;
+  background: var(--copper); color: #10151f;
+  transition: background-color .2s, transform .2s;
+}
+.ts-button:hover { background: #f27420; }
+.ts-button:active { transform: translateY(1px); }
+.ts-button.quiet { background: transparent; color: inherit; box-shadow: inset 0 0 0 1.5px currentColor; }
+.ts-button.quiet:hover { background: rgba(127,127,127,.12); }
+.ts-button.green { background: #25d366; color: #0b2414; }
+.ts-button.green:hover { background: #3ee07b; }
+.ts-button svg { inline-size: 1.15em; block-size: 1.15em; flex: none; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+
+/* ---------- Opening: the heating room ---------- */
+.anlage {
+  position: relative;
+  block-size: 760svh;
+  background:
+    radial-gradient(48% 55% at 68% 58%, rgba(232,101,15,.16), transparent 70%),
+    radial-gradient(40% 50% at 92% 30%, rgba(74,155,224,.10), transparent 70%),
+    linear-gradient(180deg, var(--deep) 0%, var(--night) 100%);
+  color: var(--paper-on-dark);
+}
+.anlage.is-static { block-size: auto; }
+.site-head {
+  position: absolute; inset: 0 0 auto 0; z-index: 3;
+  padding: clamp(.9rem, 2vw, 1.4rem) clamp(1.25rem, 4vw, 3.5rem);
+}
+.site-head nav {
+  display: flex; align-items: center; flex-wrap: wrap; gap: .4rem 1.6rem;
+  font-size: 1rem; font-weight: 470;
+}
+.site-head nav > [rel~=home] {
+  display: inline-flex; align-items: center; gap: .7rem; margin-inline-end: auto;
+  font-family: var(--display); font-size: 1.3rem; font-weight: 760; letter-spacing: -0.03em; text-decoration: none;
+}
+.site-head nav > [rel~=home] img { inline-size: 2.6rem; block-size: 2.6rem; border-radius: 50%; background: #fff; }
+.site-head nav > [rel~=home] small { display: block; font-size: .8rem; font-weight: 450; color: var(--muted-on-dark); letter-spacing: 0; }
+.site-head nav > [data-ts-keep] { font-weight: 620; color: var(--copper-light); }
+.site-head .ts-routes[popover] { background: var(--night); color: var(--paper-on-dark); border: 1px solid rgba(255,255,255,.15); border-radius: 14px; padding: 1rem 1.25rem; }
+.site-head .ts-fold { color: inherit; background: transparent; border: 1.5px solid rgba(255,255,255,.4); border-radius: 999px; padding: .45rem 1rem; font: 500 1rem var(--font); }
+
+.anlage-stage {
+  position: sticky; top: 0;
+  block-size: 100svh; min-block-size: 560px;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  grid-template-rows: 1fr auto;
+  grid-template-areas: "text work" "strip strip";
+  gap: clamp(.75rem, 2vw, 2rem) clamp(1rem, 3vw, 3rem);
+  padding: clamp(5.25rem, 11svh, 7rem) clamp(1.25rem, 4vw, 3.5rem) clamp(1rem, 3svh, 2rem);
+  overflow: hidden;
+}
+.anlage.is-static .anlage-stage { position: relative; block-size: auto; min-block-size: 100svh; }
+.anlage-text { grid-area: text; display: flex; flex-direction: column; justify-content: center; gap: clamp(.9rem, 3svh, 2.2rem); min-inline-size: 0; min-block-size: 0; }
+.anlage h1 { font-size: clamp(2.2rem, min(3.6vw, 7svh), 4.9rem); font-weight: 760; line-height: .96; letter-spacing: -0.045em; }
+.anlage h1 span { color: var(--copper-light); white-space: nowrap; }
+.anlage .context { font-size: clamp(1.05rem, .95rem + .35vw, 1.3rem); color: var(--muted-on-dark); max-inline-size: 36ch; }
+.anlage .ts-button.quiet { color: var(--paper-on-dark); }
+
+.caption {
+  border-inline-start: 3px solid var(--hot);
+  padding: .2rem 0 .2rem 1rem;
+  max-inline-size: 40ch;
+  min-block-size: 9.4rem;
+}
+.caption .cap-name { font-family: var(--display); font-size: clamp(1.3rem, 1.05rem + .7vw, 1.75rem); font-weight: 700; letter-spacing: -0.025em; }
+.caption .cap-what { color: var(--muted-on-dark); margin-block-start: .3rem; }
+.caption .cap-we { margin-block-start: .45rem; }
+.caption .cap-we strong { color: var(--brass); font-weight: 600; }
+.caption .cap-cta { margin-block-start: 1rem; }
+.caption > * { transition: opacity .3s; }
+.caption.swap > * { opacity: 0; }
+
+.anlage-work { grid-area: work; display: flex; align-items: center; justify-content: center; min-block-size: 0; min-inline-size: 0; }
+.anlage-work svg { inline-size: 100%; block-size: 100%; max-block-size: 76svh; }
+
+.strip { grid-area: strip; display: grid; gap: .6rem; }
+.strip-list { display: flex; gap: .4rem; margin: 0; padding: 0; list-style: none; overflow-x: auto; scrollbar-width: none; }
+.strip-list::-webkit-scrollbar { display: none; }
+@media (min-width: 761px) { .strip-list { flex-wrap: wrap; overflow: visible; } }
+.strip button {
+  flex: none;
+  min-block-size: 2.75rem; padding: .5rem 1rem;
+  border: 1px solid rgba(255,255,255,.22); border-radius: 999px;
+  background: transparent; color: var(--muted-on-dark);
+  font: 500 .98rem var(--font); cursor: pointer; white-space: nowrap;
+  transition: background-color .25s, color .25s, border-color .25s;
+}
+.strip button:hover { color: var(--paper-on-dark); border-color: rgba(255,255,255,.5); }
+.strip button[aria-current="step"] { background: var(--paper-on-dark); color: var(--night); border-color: var(--paper-on-dark); }
+.playhead { block-size: 3px; background: rgba(255,255,255,.14); border-radius: 3px; overflow: hidden; }
+.playhead i { display: block; block-size: 100%; inline-size: 100%; background: linear-gradient(90deg, var(--rl), var(--vl)); transform-origin: 0 50%; transform: scaleX(0); }
+.anlage.is-static .playhead { display: none; }
+
+/* SVG parts */
+#pipes .vl { stroke: var(--vl); }
+#pipes .rl { stroke: var(--rl); stroke-dasharray: 16 9; }
+#pipes .kw { stroke: var(--kw); }
+#pipes .zirk { stroke: var(--zirk); }
+.side-label text { font: 500 18px var(--font); fill: var(--muted-on-dark); }
+.part .body { transform-box: fill-box; transform-origin: 50% 50%; transition: transform .45s cubic-bezier(.2,.7,.2,1), opacity .35s, filter .35s; }
+.part.dim .body { opacity: .26; filter: saturate(.3); }
+.part.focus .body { transform: scale(1.06); }
+.part .tag { opacity: 0; transition: opacity .35s; }
+.part .tag text { font: 600 21px var(--font); fill: var(--paper-on-dark); letter-spacing: -0.01em; }
+.part .tag line { stroke: rgba(255,255,255,.45); stroke-width: 1.5; }
+.part.dim .tag { opacity: .35 !important; }
+.fan { transform-box: fill-box; transform-origin: 50% 50%; animation: spin 2.4s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.flow { fill: none; stroke: rgba(255,255,255,.7); stroke-width: 2.5; stroke-dasharray: 5 26; stroke-linecap: round; animation: flow 1.6s linear infinite; }
+@keyframes flow { to { stroke-dashoffset: -31; } }
+@media (prefers-reduced-motion: reduce) {
+  .fan, .flow { animation: none; }
+  .part .body, .caption > * { transition: none; }
+}
+
+@media (max-width: 760px) {
+  .anlage-stage {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr) auto auto;
+    grid-template-areas: "text" "work" "cap" "strip";
+    padding-block-start: 4.6rem;
+    gap: .7rem;
+  }
+  .anlage-text { display: contents; }
+  .anlage-text > .intro { grid-area: text; display: grid; gap: .8rem; }
+  .anlage .context { display: none; }
+  .anlage h1 { font-size: clamp(2rem, 9vw, 2.6rem); }
+  .caption { grid-area: cap; min-block-size: 7.2rem; font-size: 1rem; }
+  .anlage .actions .ts-button { min-block-size: 2.75rem; padding: .55rem 1.05rem; font-size: 1rem; }
+  .anlage .actions .wa { display: none; }
+  .part .tag, .side-label { display: none; }
+  .site-head nav > [rel~=home] { font-size: 1.1rem; }
+  .site-head nav > [rel~=home] img { inline-size: 2.2rem; block-size: 2.2rem; }
+}
+@media (min-width: 761px) { .anlage-text > .intro { display: grid; gap: clamp(.9rem, 2.2svh, 1.6rem); } }
+
+/* ---------- Einfach bedienbar: grössere Schrift, grosse Knöpfe ---------- */
+body { font-size: 1.1875rem; }
+.ts-button { min-block-size: 3.5rem; font-size: 1.15rem; padding-inline: 1.6rem; }
+section.block { padding-block: clamp(4rem, 8vw, 7rem); }
+.block-head { display: grid; gap: 1rem; margin-block-end: clamp(2rem, 4vw, 3.5rem); }
+.block-head .lead a { color: var(--copper-ink); font-weight: 600; white-space: nowrap; }
+
+/* Wie können wir helfen? */
+.hilfe { background: var(--surface); }
+.tiles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.tile { display: grid; grid-template-rows: auto auto 1fr auto; gap: .6rem; block-size: 100%; padding: clamp(1.3rem, 2.5vw, 1.9rem); background: var(--bg); border: 2px solid var(--line); border-radius: 20px; color: var(--ink); text-decoration: none; transition: border-color .2s, transform .2s; }
+.tile:hover { border-color: var(--copper); transform: translateY(-2px); }
+.tile svg { inline-size: 2.4rem; block-size: 2.4rem; color: var(--copper-ink); }
+.tile h3 { font-size: clamp(1.4rem, 1.15rem + .7vw, 1.75rem); }
+.tile p { color: var(--soft); }
+.tile .go { font-weight: 700; color: var(--copper-ink); text-decoration: underline; text-underline-offset: .2em; }
+@media (prefers-reduced-motion: reduce) { .tile { transition: none; } .tile:hover { transform: none; } }
+
+.checklist { list-style: none; margin: 1.6rem 0 2rem; padding: 0; display: grid; gap: .8rem; }
+.checklist li { display: flex; gap: .75rem; align-items: baseline; font-size: 1.15rem; }
+.checklist li::before { content: ""; flex: none; inline-size: .7rem; block-size: .7rem; border-radius: 50%; background: var(--copper); transform: translateY(-.05rem); }
+.boiler h2 { font-size: clamp(2rem, 1.2rem + 2.4vw, 3.3rem); }
+
+/* Boiler */
+.boiler .wrap { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+.calc { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: clamp(1.5rem, 3vw, 2.5rem); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1.5rem 2rem; align-items: center; }
+.calc svg { inline-size: clamp(150px, 17vw, 220px); }
+#b-plate { font: 700 11px var(--font); fill: #1f2548; }
+.calc .kalk, #b-trueb { transition: opacity .3s, transform .3s; transform-box: fill-box; transform-origin: 50% 100%; }
+#b-body, #b-window, #b-frame, #b-clip-r { transition: y .3s ease, height .3s ease; }
+#b-top, #b-knob { transition: transform .3s ease; }
+#b-bubbles { opacity: 0; }
+#boiler-svg.clean #b-bubbles { opacity: 1; animation: rise 2.4s ease-in infinite; }
+@keyframes rise { from { transform: translateY(0); opacity: 1; } to { transform: translateY(-120px); opacity: 0; } }
+.kalk-status { margin-block-start: .7rem; font-weight: 500; }
+.kalk-status.done { color: #1d7a45; }
+.kalk-meter { margin-block-start: .5rem; block-size: 8px; border-radius: 8px; background: #e8f1fa; overflow: hidden; }
+.kalk-meter i { display: block; block-size: 100%; inline-size: 100%; background: linear-gradient(90deg, #c9b07a, #e4d6b2); transform-origin: 0 50%; transition: transform .3s; }
+.kalk-reset { margin-block-start: .9rem; font: 500 .95rem var(--font); color: var(--copper-ink); background: none; border: 0; padding: .4rem 0; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; min-block-size: 2.75rem; }
+@media (prefers-reduced-motion: reduce) { .calc .kalk, #b-trueb, #b-body, #b-window, #b-frame, #b-clip-r, #b-top, #b-knob, .kalk-meter i { transition: none; } #boiler-svg.clean #b-bubbles { animation: none; } }
+.calc .price { white-space: nowrap; font-family: var(--display); font-size: clamp(2.3rem, 1.6rem + 2.2vw, 3.6rem); font-weight: 760; letter-spacing: -0.03em; line-height: 1; color: var(--petrol); font-variant-numeric: tabular-nums; }
+.calc label { display: block; font-weight: 600; margin-block-end: .5rem; }
+.calc output.liter { font-variant-numeric: tabular-nums; }
+.calc input[type=range] { inline-size: 100%; accent-color: var(--copper); block-size: 2rem; }
+.calc .small { grid-column: 1 / -1; font-size: .9rem; color: var(--soft); }
+.boiler .checklist { margin-block: 1.4rem 1.8rem; }
+.boiler-film { margin: 0; grid-column: 1 / -1; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: center; padding-block-start: clamp(1rem, 3vw, 2.5rem); }
+.boiler-film video { inline-size: clamp(220px, 24vw, 320px); aspect-ratio: 9 / 16; border-radius: 22px; background: #1f2548; display: block; box-shadow: 0 1px 0 var(--line); }
+.boiler-film h3 { font-family: var(--display); font-size: clamp(1.5rem, 1.1rem + 1.2vw, 2.2rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+.boiler-film p { margin-block-start: .9rem; color: var(--soft); max-inline-size: 40ch; font-size: 1.1rem; }
+@media (max-width: 560px) { .boiler-film { grid-template-columns: minmax(0, 1fr); } .boiler-film video { inline-size: min(100%, 340px); margin-inline: auto; } }
+
+
+
+
+/* ---------- Haus: vom Keller in jedes Zimmer ---------- */
+.haus { background: linear-gradient(180deg, var(--deep), var(--night)); color: var(--paper-on-dark); }
+.anlage.haus { block-size: auto; padding-block: clamp(6.2rem, 12svh, 8rem) clamp(2.5rem, 6vw, 4.5rem); }
+.haus .haus-text { display: grid; gap: 1.2rem; align-content: center; }
+.haus h1 { font-size: clamp(2.2rem, 1rem + 2.1vw, 3.3rem); }
+.haus h1 span { white-space: normal; }
+.haus-hinweis { color: var(--paper-on-dark); font-weight: 560; border-inline-start: 3px solid var(--copper); padding-inline-start: .9rem; }
+.haus-hinweis .touch { display: none; }
+@media (hover: none) { .haus-hinweis .maus { display: none; } .haus-hinweis .touch { display: inline; } }
+.haus-bild { position: relative; }
+.haus-tip { position: absolute; z-index: 5; inline-size: min(21rem, calc(100% - 8px)); padding: .9rem 1.1rem 1rem; border-radius: 14px; background: #fbf8f3; color: #1a2034; box-shadow: 0 18px 40px rgba(0,0,0,.45); pointer-events: none; font-size: 1rem; line-height: 1.45; }
+.haus-tip strong { display: block; font-family: var(--display); font-size: 1.2rem; letter-spacing: -0.02em; margin-block-end: .25rem; }
+.haus-tip .we { margin-block-start: .45rem; }
+.haus-tip .we:empty { display: none; }
+.haus-tip .we b { color: #b4520c; }
+#haus-svg .hot { fill: rgba(255,255,255,0); cursor: help; outline: none; transition: fill .2s; }
+#haus-svg .hot.on, #haus-svg .hot:focus-visible { fill: rgba(255,255,255,.09); stroke: var(--copper-light); stroke-width: 3; stroke-dasharray: 9 6; }
+.haus .wrap { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: clamp(1.5rem, 3vw, 3rem); align-items: center; }
+.haus .lead { color: var(--muted-on-dark); margin-block-start: 1.1rem; }
+.haus-zimmer { list-style: none; margin: .4rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
+.haus-zimmer button { inline-size: 100%; min-block-size: 4rem; display: grid; gap: .1rem; text-align: start; padding: .7rem 1rem; border-radius: 14px; border: 1.5px solid rgba(255,255,255,.22); background: rgba(255,255,255,.04); color: inherit; font: 600 1.08rem/1.25 var(--font); cursor: pointer; transition: background-color .3s, border-color .3s; }
+.haus-zimmer small { font-size: .95rem; font-weight: 500; color: var(--muted-on-dark); }
+.haus-zimmer button[aria-pressed=true] { border-color: var(--copper); background: rgba(232,101,15,.18); }
+.haus-zimmer button[aria-pressed=true] small { color: var(--copper-light); }
+.haus-status { margin-block-start: 1.1rem; min-block-size: 3.2em; color: var(--muted-on-dark); }
+.haus-legende { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem 1.4rem; margin: 1rem 0 0; padding: 0 1rem; font-size: 1rem; color: var(--muted-on-dark); }
+.haus-legende li { display: flex; align-items: center; gap: .5rem; }
+.haus-legende li::before { content: ""; inline-size: 1.9rem; block-size: 5px; background: var(--f); }
+.haus-legende .str::before { background: repeating-linear-gradient(90deg, var(--f) 0 8px, transparent 8px 11px); }
+.haus-legende .pkt::before { background: linear-gradient(90deg, var(--f) 0 40%, transparent 40% 47%, var(--f) 47% 56%, transparent 56% 63%, var(--f) 63%); }
+#haus-svg { inline-size: 100%; block-size: auto; }
+#haus-svg text { font: 600 23px var(--font); fill: var(--paper-on-dark); }
+#haus-svg .klein { font-size: 19px; font-weight: 500; fill: var(--muted-on-dark); }
+#haus-svg .rohr { fill: none; stroke-width: 7; stroke-linejoin: round; stroke-linecap: round; }
+#haus-svg .v { stroke: var(--vl); } #haus-svg .r { stroke: var(--rl); }
+#haus-svg .r { stroke-dasharray: 15 7; stroke-linecap: butt; } #haus-svg .w { stroke: var(--vl); stroke-dasharray: 18 4 4 4; stroke-linecap: butt; } #haus-svg .luecke.schmal { stroke-width: 11; }
+#haus-svg .z { stroke: var(--zirk); } #haus-svg .k { stroke: var(--kw); } #haus-svg .rohr.duenn { stroke-width: 5; } #haus-svg .r.duenn { stroke-dasharray: none; }
+#haus-svg .luecke { fill: none; stroke-width: 15; }
+#haus-svg .flow { stroke-width: 2.6; transition: opacity .5s; }
+#haus-svg .zimmer { cursor: pointer; }
+#haus-svg .waerme, #haus-svg .heiss { transition: opacity 1.1s; opacity: 0; }
+#haus-svg .zweig { transition: opacity .6s; opacity: .38; }
+#haus-svg .zweig .flow { opacity: 0; }
+#haus-svg .an .waerme, #haus-svg .an .heiss { opacity: 1; }
+#haus-svg .zweig.an, #haus-svg .zweig.an .flow { opacity: 1; }
+#haus-svg.ruhe .fan, #haus-svg.ruhe .flow { animation-play-state: paused; }
+#haus-svg.ruhe .flow { opacity: 0; }
+@media (max-width: 860px) {
+  .haus-bild { margin-inline: calc(-1 * clamp(1.25rem, 4vw, 3.5rem)); }
+  .haus .wrap { grid-template-columns: minmax(0, 1fr); }
+  .haus-bild { order: 2; } .haus-regler { order: 3; }
+  .haus .wrap > .haus-text { display: contents; }
+  #haus-svg text { font-size: 40px; } #haus-svg .technik { display: none; }
+  .haus-zimmer { margin-block-start: 0; }
+  .haus .wrap { gap: 1.2rem; } .haus-hinweis { font-size: 1.05rem; }
+}
+@media (prefers-reduced-motion: reduce) { #haus-svg *, .haus-zimmer button { transition: none; } }
+/* Schaden melden */
+.schaden { background: var(--sand); }
+.schaden .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+.schaden .lead { margin-block-start: 1rem; }
+.schaden .urgent { margin-block-start: 2rem; padding: 1.3rem 1.4rem; background: var(--surface); border-radius: 18px; display: grid; gap: .8rem; max-inline-size: 26rem; }
+.schaden .urgent p { font-weight: 600; }
+.schaden .urgent .ts-button { justify-content: flex-start; font-size: 1.25rem; min-block-size: 4rem; }
+.schaden .urgent svg { inline-size: 1.5rem; block-size: 1.5rem; }
+.sd-card { background: var(--surface); border-radius: 22px; padding: clamp(1.4rem, 3vw, 2.4rem); display: grid; gap: 1.8rem; }
+.sd-card fieldset { border: 0; margin: 0; padding: 0; min-inline-size: 0; }
+.sd-card legend { font-family: var(--display); font-weight: 700; font-size: 1.35rem; letter-spacing: -0.01em; margin-block-end: .8rem; padding: 0; }
+.sd-card :is(input:not([type=radio]):not([type=file]), textarea) { font: 400 1.15rem var(--font); color: var(--ink); padding: .85rem 1rem; border: 2px solid var(--line); border-radius: 12px; background: var(--bg); inline-size: 100%; }
+.sd-card :is(input:not([type=radio]):not([type=file]), textarea):focus-visible { outline: 3px solid var(--copper); outline-offset: 1px; border-color: transparent; }
+.sd-card textarea { min-block-size: 5.5rem; resize: vertical; }
+.sd-drop { position: relative; display: grid; place-items: center; gap: .4rem; text-align: center; min-block-size: 9rem; padding: 1.4rem; border: 2.5px dashed #c9b48f; border-radius: 18px; background: var(--bg); cursor: pointer; transition: border-color .2s, background-color .2s; }
+.sd-drop:hover, .sd-drop.over { border-color: var(--copper); background: #fdf0e4; }
+.sd-drop svg { inline-size: 2.8rem; block-size: 2.8rem; color: var(--copper-ink); }
+.sd-drop strong { font-size: 1.25rem; }
+.sd-drop span { color: var(--soft); }
+.sd-drop input { position: absolute; inset: 0; opacity: 0; cursor: pointer; inline-size: 100%; }
+.sd-drop:focus-within { outline: 3px solid var(--copper); outline-offset: 3px; }
+.sd-thumbs { list-style: none; margin: .9rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr)); gap: .6rem; }
+.sd-thumbs:empty { display: none; }
+.sd-thumbs li { position: relative; aspect-ratio: 1; border-radius: 12px; overflow: hidden; background: var(--bg); }
+.sd-thumbs img { inline-size: 100%; block-size: 100%; object-fit: cover; }
+.sd-thumbs button { position: absolute; inset: .3rem .3rem auto auto; inline-size: 2.4rem; block-size: 2.4rem; border: 0; border-radius: 50%; background: rgba(12,19,34,.85); color: #fff; font: 700 1.3rem/1 var(--font); cursor: pointer; }
+.sd-count { margin-block-start: .6rem; color: var(--soft); }
+.sd-done { border-inline-start: 4px solid #1d7a45; padding: .2rem 0 .2rem 1rem; }
+@media (max-width: 900px) { .schaden .wrap { grid-template-columns: minmax(0, 1fr); } }
+
+/* Ablauf */
+.ablauf { background: var(--surface); }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.5rem, 4vw, 3.5rem); }
+.steps li { display: grid; gap: .6rem; align-content: start; }
+.steps .when { font-family: var(--display); font-size: clamp(2.2rem, 1.7rem + 2vw, 3.6rem); font-weight: 760; letter-spacing: -0.03em; color: var(--copper-ink); line-height: 1; }
+.steps p { color: var(--soft); max-inline-size: 34ch; }
+
+/* FAQ */
+.faq .wrap { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(2rem, 6vw, 6rem); }
+.faq details { border-block-end: 1px solid var(--line); }
+.faq details:first-child { border-block-start: 1px solid var(--line); }
+.faq summary { display: flex; justify-content: space-between; gap: 1rem; padding-block: 1.25rem; font-size: 1.2rem; font-weight: 600; cursor: pointer; list-style: none; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-size: 1.6rem; line-height: 1; color: var(--copper-ink); transition: transform .25s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq details p { padding-block-end: 1.3rem; color: var(--soft); max-inline-size: 58ch; }
+
+/* Kontakt: ein Formular für alles */
+.kontakt { background: linear-gradient(160deg, var(--petrol), var(--night)); color: var(--paper-on-dark); }
+.kontakt .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+.kontakt .lead { color: var(--muted-on-dark); margin-block-start: 1rem; }
+.kontakt .big-actions { display: grid; gap: .75rem; margin-block-start: 2rem; max-inline-size: 26rem; }
+.kontakt .big-actions .ts-button { justify-content: flex-start; font-size: 1.25rem; min-block-size: 4rem; }
+.kontakt .big-actions svg { inline-size: 1.5rem; block-size: 1.5rem; }
+.contact-list { margin: 2rem 0 0; display: grid; gap: 1rem; }
+.contact-list div { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 1rem; }
+.contact-list dt { color: var(--muted-on-dark); }
+.contact-list dd { margin: 0; font-weight: 500; }
+.contact-list a { text-decoration-color: rgba(255,255,255,.35); text-underline-offset: .2em; }
+form.anfrage { background: var(--surface); color: var(--ink); border-radius: 22px; padding: clamp(1.4rem, 3vw, 2.4rem); display: grid; gap: 1.8rem; }
+form.anfrage fieldset { border: 0; margin: 0; padding: 0; min-inline-size: 0; }
+form.anfrage legend { font-family: var(--display); font-weight: 700; font-size: 1.35rem; letter-spacing: -0.01em; margin-block-end: .8rem; padding: 0; }
+.pick { display: flex; flex-wrap: wrap; gap: .6rem; }
+.pick label { position: relative; }
+.pick input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.pick span { display: inline-flex; align-items: center; min-block-size: 3.25rem; padding: .6rem 1.2rem; border: 2px solid var(--line); border-radius: 999px; background: var(--bg); font-weight: 560; transition: background-color .2s, border-color .2s, color .2s; }
+.pick input:checked + span { background: var(--petrol); border-color: var(--petrol); color: #fff; }
+.pick input:focus-visible + span { outline: 3px solid var(--copper); outline-offset: 2px; }
+.pick-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.pick-grid span { inline-size: 100%; border-radius: 14px; }
+.rr-days { flex-wrap: nowrap; overflow-x: auto; padding-block-end: .5rem; }
+.rr-days label { flex: none; }
+.rr-days span { flex-direction: column; justify-content: center; line-height: 1.15; border-radius: 16px; min-inline-size: 4.8rem; }
+.rr-days small { font-size: .85rem; font-weight: 400; opacity: .85; }
+.rr-times { margin-block-start: .9rem; }
+.rr-times span { font-variant-numeric: tabular-nums; }
+.fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; }
+.fields .full { grid-column: 1 / -1; }
+.fields label { display: grid; gap: .4rem; font-weight: 600; }
+.fields .opt { font-weight: 400; color: var(--soft); }
+form.anfrage :is(input:not([type=radio]), textarea) { font: 400 1.15rem var(--font); color: var(--ink); padding: .85rem 1rem; border: 2px solid var(--line); border-radius: 12px; background: var(--bg); inline-size: 100%; }
+form.anfrage :is(input:not([type=radio]), textarea):focus-visible { outline: 3px solid var(--copper); outline-offset: 1px; border-color: transparent; }
+form.anfrage textarea { min-block-size: 6.5rem; resize: vertical; }
+.summary { font-weight: 600; font-size: 1.15rem; padding: 1rem 1.2rem; background: var(--bg); border-radius: 14px; }
+.summary b { color: var(--petrol); }
+.send { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+.send .ts-button { min-block-size: 4rem; font-size: 1.25rem; }
+.done { border-inline-start: 4px solid #1d7a45; padding: .2rem 0 .2rem 1rem; display: grid; gap: .4rem; }
+.done a { color: var(--copper-ink); font-weight: 600; }
+form.anfrage .note { font-size: .95rem; color: var(--soft); }
+
+footer { background: var(--night); color: var(--muted-on-dark); padding-block: 3rem 6rem; font-size: .95rem; }
+footer .wrap { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+footer h2 { font-size: 1.05rem; color: var(--paper-on-dark); font-weight: 600; letter-spacing: 0; margin-block-end: .6rem; }
+footer p + p { margin-block-start: .5rem; }
+
+/* Mobile call bar */
+.callbar { position: fixed; inset: auto .75rem .75rem .75rem; z-index: 10; display: none; gap: .5rem; padding: .5rem; background: rgba(20,26,54,.94); border-radius: 999px; backdrop-filter: blur(8px); transform: translateY(150%); transition: transform .3s; }
+.callbar .ts-button { flex: 1; min-block-size: 2.9rem; }
+.callbar.show { transform: none; }
+
+@media (max-width: 900px) {
+  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .boiler .wrap, .faq .wrap, .kontakt .wrap { grid-template-columns: minmax(0, 1fr); }
+  .steps { grid-template-columns: minmax(0, 1fr); }
+  footer .wrap { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 760px) { .callbar { display: flex; } }
+@media (max-width: 560px) {
+  .tiles, .pick-grid, .fields, .send { grid-template-columns: minmax(0, 1fr); }
+  .calc { grid-template-columns: minmax(0, 1fr); justify-items: start; }
+  .contact-list div { grid-template-columns: minmax(0, 1fr); gap: .1rem; }
+}
+</style>
+</head>
+<body>
+
+<section class="anlage haus" id="anlage" aria-labelledby="titel">
+  <header class="site-head">
+    <nav data-ts-menu="Menü" aria-label="Hauptnavigation">
+      <a href="#anlage" rel="home"><img src="balci-logo.png" alt="" width="42" height="42"><span>Balci<small>Haustechnik</small></span></a>
+      <a href="#hilfe">Leistungen</a>
+      <a href="#schaden">Schaden melden</a>
+      <a href="#boiler">Boiler entkalken</a>
+      <a href="#faq">Fragen</a>
+      <a href="#kontakt">Kontakt &amp; Rückruf</a>
+      <a href="tel:+41762683999" data-ts-keep>076 268 39 99</a>
+    </nav>
+  </header>
+
+  <div class="wrap" id="haus">
+      <div class="haus-text">
+        <h1 id="titel">Wärme &amp; Wasser. <span>Zuverlässig gelöst.</span></h1>
+        <p class="context">Wir bauen Heizungsanlagen mit Wärmepumpe – und reparieren Sanitär und Heizung. Aus Embrach, im Zürcher Unterland und in Zürich.</p>
+        <p class="haus-hinweis"><span class="maus">Fahren Sie mit der Maus über die Anlage im Keller: Wir erklären Ihnen jedes Teil.</span><span class="touch">Tippen Sie auf ein Teil der Anlage im Keller: Wir erklären es Ihnen.</span></p>
+        <div class="actions">
+          <a class="ts-button" href="#kontakt" data-anliegen="Neue Heizung (Wärmepumpe)">Jetzt gratis beraten lassen</a>
+          <a class="ts-button quiet" href="tel:+41762683999"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Anrufen</a>
+        </div>
+        <div class="haus-regler">
+          <ul class="haus-zimmer" aria-label="Heizkörper ein- und ausschalten"><li><button type="button" data-room="schlaf" aria-pressed="true">Schlafzimmer<small>warm</small></button></li><li><button type="button" data-room="bad" aria-pressed="true">Bad<small>warm</small></button></li><li><button type="button" data-room="wohn" aria-pressed="true">Wohnzimmer<small>warm</small></button></li><li><button type="button" data-room="kueche" aria-pressed="true">Küche<small>warm</small></button></li></ul>
+          <p class="haus-status" id="haus-status" aria-live="polite">Rot fliesst das warme Wasser hinauf, blau kommt es abgekühlt zurück. Tippen Sie auf ein Zimmer.</p>
+        </div>
+      </div>
+      <div class="haus-bild">
+        <svg viewBox="10 0 1190 1172" id="haus-svg" role="group" aria-labelledby="haus-t haus-d">
+          <title id="haus-t">Haus im Schnitt mit Heizungskeller</title>
+          <desc id="haus-d">Aussen steht die Wärmepumpe. Im Keller sind Steuerung, Umschaltventil, Rücklauf mit Schmutzfänger und Umwälzpumpe, Ausdehnungsgefäss, Boiler mit Heizschlange, Elektroeinsatz, Zirkulationspumpe und Sicherheitsgruppe, der Wasseranschluss mit Zähler, der Pufferspeicher mit Elektroeinsatz und die gemischte Heizgruppe. Von dort führen der Vorlauf (rot) und der Rücklauf (blau gestrichelt) zu den Heizkörpern in Wohnzimmer, Küche, Schlafzimmer und Bad. Warmwasser und Kaltwasser gehen im Steigschacht in Küche und Bad, die Zirkulation führt zurück in den Boiler. Vereinfachtes Prinzipschema.</desc>
+          <defs>
+            
+          <linearGradient id="g-cyl" x1="0" x2="1">
+            <stop offset="0" stop-color="#9ea9b6"/><stop offset=".32" stop-color="#eef1f4"/><stop offset=".68" stop-color="#d3d9e0"/><stop offset="1" stop-color="#8e99a6"/>
+          </linearGradient>
+          <linearGradient id="g-white" x1="0" x2="1">
+            <stop offset="0" stop-color="#c4ccd5"/><stop offset=".3" stop-color="#ffffff"/><stop offset=".72" stop-color="#e9edf1"/><stop offset="1" stop-color="#b3bcc7"/>
+          </linearGradient>
+          <linearGradient id="g-box" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#eef1f4"/><stop offset="1" stop-color="#c3cad3"/>
+          </linearGradient>
+          <linearGradient id="g-ag" x1="0" x2="1">
+            <stop offset="0" stop-color="#9a2c1b"/><stop offset=".35" stop-color="#e0583a"/><stop offset=".75" stop-color="#c4432a"/><stop offset="1" stop-color="#8a2716"/>
+          </linearGradient>
+          <linearGradient id="g-loop" x1="0" y1="1" x2="0" y2="0">
+            <stop offset="0" stop-color="#ef4a3c"/><stop offset="1" stop-color="#4a9be0"/>
+          </linearGradient>
+          <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+            <rect width="12" height="12" fill="#2a3358"/><path d="M0 0V12" stroke="#55608a" stroke-width="4"/>
+          </pattern>
+        
+            <radialGradient id="h-warm-l" cx=".25" cy=".8" r=".95"><stop offset="0" stop-color="#e8650f" stop-opacity=".8"/><stop offset="1" stop-color="#d9a441" stop-opacity=".22"/></radialGradient>
+            <radialGradient id="h-warm-r" cx=".74" cy=".8" r=".95"><stop offset="0" stop-color="#e8650f" stop-opacity=".8"/><stop offset="1" stop-color="#d9a441" stop-opacity=".22"/></radialGradient>
+            <linearGradient id="h-heiss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7a3c"/><stop offset="1" stop-color="#ef4a3c"/></linearGradient>
+          </defs>
+          <!-- Erdreich, Dach, Mauern -->
+          <path d="M10 690 H1200 V1172 H10 Z" fill="#241f2b"/><path d="M10 690 H200 M1136 690 H1200" stroke="#6d8a5a" stroke-width="8"/>
+          <path d="M150 240 L668 14 L1186 240 Z" fill="#a8482a"/><path d="M218 240 L668 44 L1118 240 Z" fill="#26304f"/>
+          <path d="M200 236 H1136 V1150 H200 Z" fill="#cfd4dc"/>
+          <rect x="218" y="446" width="900" height="30" fill="#46507a"/><rect x="218" y="676" width="900" height="30" fill="#46507a"/>
+          <rect x="648" y="250" width="120" height="456" fill="#46507a"/>
+          <rect x="218" y="706" width="900" height="426" fill="#1a2340"/>
+          
+          <g class="zimmer" data-room="schlaf">
+            <rect x="218" y="250" width="430" height="196" fill="#313c63"/>
+            <rect class="waerme" x="218" y="250" width="430" height="196" fill="url(#h-warm-l)"/>
+            <rect x="276" y="298" width="92" height="50" rx="3" fill="#10182c" stroke="#e9edf1" stroke-width="5"/>
+            <path d="M322 298 v50" stroke="#e9edf1" stroke-width="4"/>
+            <g transform="translate(-40 -111.5) scale(1.25)"><path d="M400 446 V372 h10 v26 h104 v-14 h8 V446 h-8 v-14 H410 v14 Z" fill="#8a6b52"/><rect x="410" y="394" width="104" height="22" rx="8" fill="#e8dfd2"/><rect x="414" y="382" width="34" height="16" rx="7" fill="#fff"/></g>
+            <rect x="262" y="358" width="120" height="62" rx="7" fill="#e5e9ee"/><path d="M277 364 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M292 364 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M307 364 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M322 364 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M337 364 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M352 364 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M367 364 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/>
+            <g class="heiss"><rect x="262" y="358" width="120" height="62" rx="7" fill="url(#h-heiss)"/><path d="M277 364 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M292 364 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M307 364 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M322 364 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M337 364 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M352 364 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M367 364 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/></g>
+            <rect x="382" y="398" width="14" height="18" rx="4" fill="#fff" stroke="#8e99a6" stroke-width="2"/>
+            <text x="234" y="284">Schlafzimmer</text>
+          </g>
+          <g class="zimmer" data-room="bad">
+            <rect x="768" y="250" width="350" height="196" fill="#313c63"/>
+            <rect class="waerme" x="768" y="250" width="350" height="196" fill="url(#h-warm-r)"/>
+            <rect x="959" y="298" width="92" height="50" rx="3" fill="#10182c" stroke="#e9edf1" stroke-width="5"/>
+            <path d="M1005 298 v50" stroke="#e9edf1" stroke-width="4"/>
+            <circle cx="820" cy="326" r="23" fill="#a9c6dd"/><path d="M788 364 h64 q-3 24 -22 24 h-20 q-19 0 -22 -24 Z" fill="#eef1f4"/><path d="M820 364 v-10 h10" fill="none" stroke="#c9d0d8" stroke-width="4" stroke-linecap="round"/><rect x="866" y="292" width="60" height="148" fill="rgba(169,198,221,.22)" stroke="#a9c6dd" stroke-width="2"/><rect x="864" y="438" width="64" height="8" rx="2" fill="#eef1f4"/><path d="M892 370 V312 H880 M872 314 h16" fill="none" stroke="#c9d0d8" stroke-width="4" stroke-linecap="round"/>
+            <rect x="945" y="358" width="120" height="62" rx="7" fill="#e5e9ee"/><path d="M960 364 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M975 364 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M990 364 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M1005 364 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M1020 364 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M1035 364 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M1050 364 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/>
+            <g class="heiss"><rect x="945" y="358" width="120" height="62" rx="7" fill="url(#h-heiss)"/><path d="M960 364 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M975 364 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M990 364 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M1005 364 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M1020 364 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M1035 364 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M1050 364 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/></g>
+            <rect x="931" y="398" width="14" height="18" rx="4" fill="#fff" stroke="#8e99a6" stroke-width="2"/>
+            <text x="784" y="284">Bad</text>
+          </g>
+          <g class="zimmer" data-room="wohn">
+            <rect x="218" y="476" width="430" height="200" fill="#313c63"/>
+            <rect class="waerme" x="218" y="476" width="430" height="200" fill="url(#h-warm-l)"/>
+            <rect x="276" y="524" width="92" height="50" rx="3" fill="#10182c" stroke="#e9edf1" stroke-width="5"/>
+            <path d="M322 524 v50" stroke="#e9edf1" stroke-width="4"/>
+            <g transform="translate(-40 -169) scale(1.25)"><rect x="402" y="602" width="112" height="46" rx="14" fill="#4b6d86"/><rect x="394" y="632" width="128" height="34" rx="12" fill="#5c8099"/><path d="M406 676 v-10 M510 676 v-10" stroke="#2a3358" stroke-width="7"/></g>
+            <rect x="262" y="588" width="120" height="62" rx="7" fill="#e5e9ee"/><path d="M277 594 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M292 594 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M307 594 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M322 594 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M337 594 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M352 594 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M367 594 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/>
+            <g class="heiss"><rect x="262" y="588" width="120" height="62" rx="7" fill="url(#h-heiss)"/><path d="M277 594 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M292 594 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M307 594 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M322 594 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M337 594 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M352 594 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M367 594 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/></g>
+            <rect x="382" y="628" width="14" height="18" rx="4" fill="#fff" stroke="#8e99a6" stroke-width="2"/>
+            <text x="234" y="510">Wohnzimmer</text>
+          </g>
+          <g class="zimmer" data-room="kueche">
+            <rect x="768" y="476" width="350" height="200" fill="#313c63"/>
+            <rect class="waerme" x="768" y="476" width="350" height="200" fill="url(#h-warm-r)"/>
+            <rect x="959" y="524" width="92" height="50" rx="3" fill="#10182c" stroke="#e9edf1" stroke-width="5"/>
+            <path d="M1005 524 v50" stroke="#e9edf1" stroke-width="4"/>
+            <rect x="786" y="526" width="130" height="36" rx="3" fill="#cabda8"/><rect x="786" y="606" width="130" height="70" fill="#d8cdbb"/><rect x="782" y="598" width="138" height="9" rx="2" fill="#8a6b52"/><path d="M851 562 V526 M886 607 V676" stroke="#a99b86" stroke-width="2.5"/><path d="M845 598 V578 q0 -8 -8 -8 h-8 v6" fill="none" stroke="#c9d0d8" stroke-width="4.5" stroke-linecap="round"/>
+            <rect x="945" y="588" width="120" height="62" rx="7" fill="#e5e9ee"/><path d="M960 594 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M975 594 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M990 594 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M1005 594 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M1020 594 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M1035 594 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/><path d="M1050 594 v50" stroke="rgba(31,37,72,.28)" stroke-width="2.5"/>
+            <g class="heiss"><rect x="945" y="588" width="120" height="62" rx="7" fill="url(#h-heiss)"/><path d="M960 594 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M975 594 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M990 594 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M1005 594 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M1020 594 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M1035 594 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/><path d="M1050 594 v50" stroke="rgba(255,255,255,.5)" stroke-width="2.5"/></g>
+            <rect x="931" y="628" width="14" height="18" rx="4" fill="#fff" stroke="#8e99a6" stroke-width="2"/>
+            <text x="784" y="510">Küche</text>
+          </g>
+          <!-- Wärmepumpe draussen -->
+          <g>
+            <rect x="34" y="566" width="144" height="112" rx="7" fill="url(#g-box)"/><rect x="44" y="576" width="92" height="92" rx="4" fill="#232b48"/>
+            <circle cx="90" cy="622" r="38" fill="#1a2140"/>
+            <g class="fan" fill="#6b7893"><ellipse cx="90" cy="604" rx="8" ry="17"/><ellipse cx="90" cy="604" rx="8" ry="17" transform="rotate(120 90 622)"/><ellipse cx="90" cy="604" rx="8" ry="17" transform="rotate(240 90 622)"/><circle cx="90" cy="622" r="6" fill="#c9d0d8"/></g>
+            <rect x="44" y="678" width="20" height="10" fill="#8e99a6"/><rect x="148" y="678" width="20" height="10" fill="#8e99a6"/>
+          </g>
+          <!-- Fühlerleitungen der Steuerung -->
+          <path d="M280 900 V717 H556 V1040 H572" fill="none" stroke="#d9a441" stroke-width="1.6" stroke-dasharray="2 4" opacity=".75"/>
+          <!-- Leitungen -->
+          <path class="rohr v" d="M95 684 V756 H232 V1084 H326 V744 H948 V1084 H1030 V686 H660 V456"/><path class="rohr v" d="M948 870 H918"/>
+          <path class="luecke" d="M318 1066 H334" stroke="#1a2340"/><path class="luecke" d="M1022 698 H1038" stroke="#46507a"/><path class="luecke" d="M676 678 V694" stroke="#46507a"/>
+          <path class="rohr r" d="M812 1102 H786 V764 H378 V1066 H246 V740 H135 V684"/><path class="rohr r" d="M572 1090 H508 V764"/><path class="rohr r" d="M676 468 V698 H1070 V1102 H918"/>
+          <path class="rohr r duenn" d="M426 764 V1108 H444"/><path class="rohr r duenn" d="M408 878 V904 H426"/>
+          <path class="luecke" d="M370 784 H386" stroke="#1a2340"/><path class="luecke" d="M418 784 H434" stroke="#1a2340"/><path class="luecke" d="M500 784 H516" stroke="#1a2340"/>
+          <path class="rohr v" d="M326 884 H350 V784 H534 V1000 H572"/>
+          <path class="luecke" d="M660 460 V476" stroke="#46507a"/>
+          <g class="zweig" data-room="schlaf"><path class="rohr r" d="M280 420 V468 H676"/><path class="rohr v" d="M660 456 H365 V420"/><path class="flow" d="M660 456 H365 V420"/><path class="flow" d="M280 420 V468 H676"/></g><g class="zweig" data-room="bad"><path class="rohr r" d="M1045 420 V468 H676"/><path class="rohr v" d="M660 456 H960 V420"/><path class="flow" d="M660 456 H960 V420"/><path class="flow" d="M1045 420 V468 H676"/></g><g class="zweig" data-room="wohn"><path class="rohr r" d="M280 650 V698 H676"/><path class="rohr v" d="M660 686 H365 V650"/><path class="flow" d="M660 686 H365 V650"/><path class="flow" d="M280 650 V698 H676"/></g><g class="zweig" data-room="kueche"><path class="rohr r" d="M1045 650 V698"/><path class="rohr v" d="M960 686 V650"/><path class="flow" d="M960 686 V650"/><path class="flow" d="M1045 650 V698"/></g>
+          <path class="flow" d="M95 684 V756 H232 V1084 H326 V744 H948 V1084 H1030 V686 H660 V456"/><path class="flow" d="M812 1102 H786 V764 H378 V1066 H246 V740 H135 V684"/><path class="flow" d="M676 468 V698 H1070 V1102 H918"/>
+          <!-- Warmwasser, Zirkulation, Kaltwasser -->
+          <path class="luecke schmal" d="M696 449 V463" stroke="#46507a"/><path class="luecke schmal" d="M696 461 V475" stroke="#46507a"/><path class="luecke schmal" d="M696 679 V693" stroke="#46507a"/><path class="luecke schmal" d="M696 691 V705" stroke="#46507a"/><path class="luecke schmal" d="M724 449 V463" stroke="#46507a"/><path class="luecke schmal" d="M724 461 V475" stroke="#46507a"/><path class="luecke schmal" d="M724 679 V693" stroke="#46507a"/><path class="luecke schmal" d="M724 691 V705" stroke="#46507a"/><path class="luecke schmal" d="M752 449 V463" stroke="#46507a"/><path class="luecke schmal" d="M752 461 V475" stroke="#46507a"/><path class="luecke schmal" d="M752 679 V693" stroke="#46507a"/><path class="luecke schmal" d="M752 691 V705" stroke="#46507a"/><path class="luecke schmal" d="M696 737 V751" stroke="#1a2340"/><path class="luecke schmal" d="M696 757 V771" stroke="#1a2340"/><path class="luecke schmal" d="M724 737 V751" stroke="#1a2340"/><path class="luecke schmal" d="M724 757 V771" stroke="#1a2340"/><path class="luecke schmal" d="M752 737 V751" stroke="#1a2340"/><path class="luecke schmal" d="M752 757 V771" stroke="#1a2340"/><path class="luecke schmal" d="M1023 724 H1037" stroke="#1a2340"/><path class="luecke schmal" d="M1063 724 H1077" stroke="#1a2340"/><path class="rohr z duenn" d="M724 408 V985 H672"/><path class="rohr k duenn" d="M1200 724 H752 M752 420 V1112 H672 M752 1010 H770 M752 420 H900 V372"/><path class="rohr k duenn" d="M752 648 H852 V600"/><path class="luecke schmal" d="M717 636 H731" stroke="#46507a"/><path class="luecke schmal" d="M745 636 H759" stroke="#46507a"/><path class="rohr w duenn" d="M696 636 H838 V600"/><path class="rohr w duenn" d="M672 876 H696 V408 H884 V372 M812 408 V388"/><path class="rohr k duenn" d="M828 420 V388"/><path class="flow" d="M724 408 V985 H672"/><circle cx="1050" cy="724" r="11" fill="#fff" stroke="#8e99a6" stroke-width="2"/><path d="M1045 729 L1055 719 M1050 719 h5 v5" stroke="#1f2548" stroke-width="2" fill="none"/><path d="M1084 715 V733 L1094 724 Z M1104 715 V733 L1094 724 Z" fill="#1f2548" stroke="#eef1f4" stroke-width="2"/><rect x="976" y="714" width="24" height="20" rx="3" fill="#e5e9ee" stroke="#8e99a6" stroke-width="2"/><path d="M988 717 v14" stroke="#1f2548" stroke-width="2" stroke-dasharray="2.5 1.5"/><rect x="882" y="364" width="20" height="9" rx="3" fill="#c9d0d8"/>
+          <path d="M687 842 H705 L696 852 Z M687 862 H705 L696 852 Z" fill="#1f2548" stroke="#eef1f4" stroke-width="2"/><path d="M715 842 H733 L724 852 Z M715 862 H733 L724 852 Z" fill="#1f2548" stroke="#eef1f4" stroke-width="2"/><circle cx="724" cy="894" r="15" fill="#fff" stroke="#8e99a6" stroke-width="2"/><path d="M712 890 H736 L724 908 Z" fill="#1f2548"/><path d="M715 920 H733 L724 930 Z" fill="#eef1f4" stroke="#eef1f4" stroke-width="2"/><path d="M715 940 H733 L724 930 Z" fill="#1f2548" stroke="#eef1f4" stroke-width="2"/><path d="M715 950 H733 L724 960 Z M715 970 H733 L724 960 Z" fill="#1f2548" stroke="#eef1f4" stroke-width="2"/>
+          <path d="M743 842 H761 L752 852 Z M743 862 H761 L752 852 Z" fill="#1f2548" stroke="#eef1f4" stroke-width="2"/><path d="M743 920 H761 L752 930 Z" fill="#eef1f4" stroke="#eef1f4" stroke-width="2"/><path d="M743 940 H761 L752 930 Z" fill="#1f2548" stroke="#eef1f4" stroke-width="2"/><path d="M770 1010 V996" stroke="#eef1f4" stroke-width="3"/><path d="M763 996 H777 L770 987 Z M770 987 L780 981 V993 Z" fill="#1f2548" stroke="#eef1f4" stroke-width="1.5"/><path d="M770 986 l-4 -4 l8 -4 l-6 -5" fill="none" stroke="#eef1f4" stroke-width="2"/>
+          <!-- Vorlauf mit Umschaltventil, Rücklauf mit Schmutzfänger und Pumpe -->
+          <path d="M317 836 H335 L326 846 Z M317 856 H335 L326 846 Z" fill="#1f2548" stroke="#eef1f4" stroke-width="2"/><path d="M316 873 H336 L326 884 Z M316 895 H336 L326 884 Z M326 884 L339 875 V893 Z" fill="#c9a227" stroke="#eef1f4" stroke-width="1.5"/><rect x="304" y="878" width="11" height="12" rx="2" fill="#e5e9ee"/><circle cx="326" cy="922" r="7" fill="#fff" stroke="#1f2548" stroke-width="2"/><path d="M321 927 L331 917" stroke="#1f2548" stroke-width="2"/><path d="M317 1030 H335 L326 1040 Z M317 1050 H335 L326 1040 Z" fill="#1f2548" stroke="#eef1f4" stroke-width="2"/>
+          <path d="M369 836 H387 L378 846 Z M369 856 H387 L378 846 Z" fill="#1f2548" stroke="#eef1f4" stroke-width="2"/><circle cx="378" cy="884" r="7" fill="#fff" stroke="#1f2548" stroke-width="2"/><path d="M373 889 L383 879" stroke="#1f2548" stroke-width="2"/><rect x="368" y="904" width="20" height="24" rx="3" fill="#e5e9ee" stroke="#8e99a6" stroke-width="2"/><path d="M373 916 h10" stroke="#1f2548" stroke-width="2" stroke-dasharray="2.5 1.5"/><circle cx="378" cy="958" r="15" fill="#fff" stroke="#8e99a6" stroke-width="2"/><path d="M366 954 H390 L378 972 Z" fill="#1f2548"/><path d="M369 986 H387 L378 996 Z" fill="#eef1f4" stroke="#eef1f4" stroke-width="2"/><path d="M369 1006 H387 L378 996 Z" fill="#1f2548" stroke="#eef1f4" stroke-width="2"/><path d="M369 1030 H387 L378 1040 Z M369 1050 H387 L378 1040 Z" fill="#1f2548" stroke="#eef1f4" stroke-width="2"/>
+          <path d="M499 836 H517 L508 846 Z M499 856 H517 L508 846 Z" fill="#1f2548" stroke="#eef1f4" stroke-width="2"/><circle cx="508" cy="876" r="7" fill="#fff" stroke="#1f2548" stroke-width="2"/><path d="M503 881 L513 871" stroke="#1f2548" stroke-width="2"/><path d="M525 836 H543 L534 846 Z M525 856 H543 L534 846 Z" fill="#1f2548" stroke="#eef1f4" stroke-width="2"/><circle cx="534" cy="876" r="7" fill="#fff" stroke="#1f2548" stroke-width="2"/><path d="M529 881 L539 871" stroke="#1f2548" stroke-width="2"/><circle cx="408" cy="868" r="9" fill="#fff" stroke="#1f2548" stroke-width="2"/><path d="M401 875 L415 861" stroke="#1f2548" stroke-width="2"/>
+          <!-- Steuerung -->
+          <rect x="254" y="900" width="54" height="84" rx="5" fill="#e5e9ee"/><rect x="261" y="910" width="40" height="26" rx="3" fill="#1f2548"/><path d="M265 928 l7 -7 l7 4 l8 -9 l10 6" fill="none" stroke="#3ed07a" stroke-width="2.5"/>
+          <g fill="#8e99a6"><circle cx="267" cy="954" r="3"/><circle cx="281" cy="954" r="3"/><circle cx="295" cy="954" r="3"/></g>
+          <!-- Ausdehnungsgefäss -->
+          <rect x="441" y="1022" width="46" height="92" rx="14" fill="url(#g-ag)"/><rect x="446" y="1114" width="36" height="14" fill="#3a3f52"/>
+          <!-- Boiler -->
+          <rect x="572" y="836" width="100" height="292" rx="18" fill="url(#g-white)"/>
+          <path d="M572 1000 H622 L656 1012 L588 1026 L656 1040 L588 1054 L656 1068 L588 1080 L622 1090 H572" fill="none" stroke="var(--vl)" stroke-width="3.5" stroke-linejoin="round" opacity=".85"/>
+          <circle cx="622" cy="906" r="7" fill="#fff" stroke="#1f2548" stroke-width="2"/><path d="M617 911 L627 901" stroke="#1f2548" stroke-width="2"/><circle cx="622" cy="1046" r="18" fill="#f2d23a" stroke="#8e99a6" stroke-width="2"/><path d="M625 1034 L614 1048 H622 L618 1059 L631 1043 H623 Z" fill="#1f2548"/><path d="M554 1000 V986" stroke="#eef1f4" stroke-width="3"/><path d="M547 986 H561 L554 977 Z M554 977 L564 971 V983 Z" fill="#1f2548" stroke="#eef1f4" stroke-width="1.5"/><path d="M554 976 l-4 -4 l8 -4 l-6 -5" fill="none" stroke="#eef1f4" stroke-width="2"/>
+          <!-- Pufferspeicher -->
+          <rect x="812" y="850" width="106" height="278" rx="24" fill="url(#g-cyl)"/><rect x="860" y="838" width="10" height="14" fill="#8e99a6"/>
+          <circle cx="865" cy="914" r="7" fill="#fff" stroke="#1f2548" stroke-width="2"/><path d="M860 919 L870 909" stroke="#1f2548" stroke-width="2"/><circle cx="865" cy="1070" r="20" fill="#f2d23a" stroke="#8e99a6" stroke-width="2"/><path d="M868 1058 L857 1072 H865 L861 1083 L874 1067 H866 Z" fill="#1f2548"/><path d="M932 870 V856" stroke="#eef1f4" stroke-width="3"/><path d="M925 856 H939 L932 847 Z M932 847 L942 841 V853 Z" fill="#1f2548" stroke="#eef1f4" stroke-width="1.5"/><path d="M932 846 l-4 -4 l8 -4 l-6 -5" fill="none" stroke="#eef1f4" stroke-width="2"/>
+          <!-- Heizgruppe -->
+          <rect x="1006" y="856" width="90" height="158" rx="8" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.35)" stroke-width="1.5"/>
+          <path d="M1036 992 H1070" stroke="var(--rl)" stroke-width="6"/>
+          <path d="M1021 866 H1039 L1030 876 Z M1021 886 H1039 L1030 876 Z" fill="#1f2548" stroke="#eef1f4" stroke-width="2"/><path d="M1061 866 H1079 L1070 876 Z M1061 886 H1079 L1070 876 Z" fill="#1f2548" stroke="#eef1f4" stroke-width="2"/><path d="M1021 900 H1039 L1030 910 Z" fill="#1f2548" stroke="#eef1f4" stroke-width="2"/><path d="M1021 920 H1039 L1030 910 Z" fill="#eef1f4" stroke="#eef1f4" stroke-width="2"/><circle cx="1030" cy="950" r="15" fill="#fff" stroke="#8e99a6" stroke-width="2"/><path d="M1018 954 H1042 L1030 936 Z" fill="#1f2548"/><path d="M1020 981 H1040 L1030 992 Z M1020 1003 H1040 L1030 992 Z M1030 992 L1043 983 V1001 Z" fill="#c9a227" stroke="#eef1f4" stroke-width="1.5"/><rect x="1008" y="986" width="11" height="12" rx="2" fill="#e5e9ee"/>
+          <path d="M1021 1036 H1039 L1030 1046 Z M1021 1056 H1039 L1030 1046 Z" fill="#1f2548" stroke="#eef1f4" stroke-width="2"/><path d="M1061 1036 H1079 L1070 1046 Z M1061 1056 H1079 L1070 1046 Z" fill="#1f2548" stroke="#eef1f4" stroke-width="2"/>
+          <g class="technik">
+            <text class="klein" x="34" y="552">Wärmepumpe</text><text class="klein" x="252" y="1008" style="font-size:17px">Regler</text>
+            <text class="klein" x="622" y="826" text-anchor="middle">Boiler</text><text class="klein" x="865" y="828" text-anchor="middle">Puffer</text>
+            <text class="klein" x="1168" y="750" text-anchor="middle" style="font-size:16px">Wasser</text>
+            <text class="klein" x="1106" y="1126" text-anchor="end" style="font-size:17px">Heizgruppe</text>
+          </g>
+          <g class="hots"><rect class="hot" data-tip="wp" x="28" y="540" width="156" height="152" rx="12" tabindex="0" role="button" aria-label="Wärmepumpe: erklären"/><rect class="hot" data-tip="schacht" x="690" y="262" width="70" height="404" rx="12" tabindex="0" role="button" aria-label="Steigschacht: erklären"/><rect class="hot" data-tip="wasser" x="964" y="704" width="156" height="42" rx="12" tabindex="0" role="button" aria-label="Wasseranschluss: erklären"/><rect class="hot" data-tip="steuerung" x="246" y="894" width="70" height="124" rx="12" tabindex="0" role="button" aria-label="Regler: erklären"/><rect class="hot" data-tip="hydraulik" x="310" y="830" width="90" height="226" rx="12" tabindex="0" role="button" aria-label="Umschaltventil und Pumpe: erklären"/><rect class="hot" data-tip="ag" x="398" y="850" width="96" height="282" rx="12" tabindex="0" role="button" aria-label="Ausdehnungsgefäss: erklären"/><rect class="hot" data-tip="boiler" x="564" y="808" width="114" height="324" rx="12" tabindex="0" role="button" aria-label="Boiler: erklären"/><rect class="hot" data-tip="sanitaer" x="682" y="834" width="100" height="192" rx="12" tabindex="0" role="button" aria-label="Sicherheitsgruppe und Zirkulation: erklären"/><rect class="hot" data-tip="puffer" x="804" y="810" width="120" height="322" rx="12" tabindex="0" role="button" aria-label="Pufferspeicher: erklären"/><rect class="hot" data-tip="gruppe" x="998" y="850" width="106" height="210" rx="12" tabindex="0" role="button" aria-label="Heizgruppe: erklären"/></g>
+        </svg>
+        <div class="haus-tip" id="haus-tip" role="tooltip" hidden><strong></strong><p class="was"></p><p class="we"></p></div>
+        <ul class="haus-legende"><li style="--f:var(--vl)">Vorlauf</li><li class="str" style="--f:var(--rl)">Rücklauf</li><li class="pkt" style="--f:var(--vl)">Warmwasser</li><li style="--f:var(--zirk)">Zirkulation</li><li style="--f:var(--kw)">Kaltwasser</li></ul>
+      </div>
+    </div>
+</section>
+
+<main>
+  <section class="block hilfe" id="hilfe" aria-labelledby="h-hilfe">
+    <div class="wrap">
+      <div class="block-head">
+        <h2 id="h-hilfe">Wie können wir helfen?</h2>
+        <p class="lead">Tippen Sie an, was Sie brauchen. Oder rufen Sie einfach an: <a href="tel:+41762683999">076 268 39 99</a></p>
+      </div>
+      <ul class="tiles">
+        <li><a class="tile" href="#kontakt" data-anliegen="Neue Heizung (Wärmepumpe)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg>
+          <h3>Neue Heizung</h3><p>Wir bauen die ganze Anlage: Wärmepumpe, Pufferspeicher, Boiler und Heizgruppe. Den Preis kennen Sie vorher.</p><span class="go">Offerte anfragen</span></a></li>
+        <li><a class="tile" href="#schaden">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.6 6 11a6 6 0 0 1-12 0c0-4.4 6-11 6-11z"/></svg>
+          <h3>Reparatur</h3><p>Leck, verstopfter Abfluss, Heizung kalt oder kein Warmwasser: Wir finden die Ursache und beheben sie.</p><span class="go">Schaden mit Foto melden</span></a></li>
+        <li><a class="tile" href="#kontakt" data-anliegen="Badsanierung">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18v3a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-3z"/><path d="M6 12V5a2 2 0 0 1 4 0"/></svg>
+          <h3>Badsanierung</h3><p>Ihr neues Bad aus einer Hand: Rückbau, neue Leitungen, bodenebene Dusche, Wand-WC und Lavabo.</p><span class="go">Bad anfragen</span></a></li>
+        <li><a class="tile" href="#kontakt" data-anliegen="Heizkörper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M8 6v13M12 6v13M16 6v13"/></svg>
+          <h3>Heizkörper</h3><p>Alten Heizkörper demontieren, neuen montieren, anschliessen und entlüften.</p><span class="go">Montage anfragen</span></a></li>
+        <li><a class="tile" href="#kontakt" data-anliegen="Boiler-Entkalkung">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="3"/><path d="M10 15h4"/></svg>
+          <h3>Boiler entkalken</h3><p>CHF 1.– pro Liter Boilerinhalt*. Empfohlen alle 2 bis 5 Jahre.</p><span class="go">Entkalkung anfragen</span></a></li>
+        <li><a class="tile" href="#kontakt" data-anliegen="Etwas anderes">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5v.01"/></svg>
+          <h3>Etwas anderes</h3><p>Beschreiben Sie kurz Ihr Anliegen – wir melden uns bei Ihnen.</p><span class="go">Anfrage schreiben</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block schaden" id="schaden" aria-labelledby="h-schaden">
+    <div class="wrap">
+      <div>
+        <h2 id="h-schaden">Schaden melden – mit Foto.</h2>
+        <p class="lead">Fotografieren Sie, was kaputt ist, und schicken Sie es uns. Mit dem Foto sehen wir sofort, was zu tun ist.</p>
+        <div class="urgent">
+          <p>Läuft Wasser aus? Rufen Sie direkt an.</p>
+          <a class="ts-button" href="tel:+41762683999"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>076 268 39 99 anrufen</a>
+        </div>
+      </div>
+      <form class="sd-card" id="schaden-form" action="https://formsubmit.co/info@balcihaustechnik.ch" method="POST" enctype="multipart/form-data" novalidate>
+        <input type="hidden" name="_subject" value="Schaden gemeldet">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="">
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+        <fieldset>
+          <legend>Was ist passiert?</legend>
+          <div class="pick pick-grid">
+            <label><input type="radio" name="Art" value="Wasser / Leck" checked><span>Wasser / Leck</span></label>
+            <label><input type="radio" name="Art" value="Heizung kalt"><span>Heizung kalt</span></label>
+            <label><input type="radio" name="Art" value="Kein Warmwasser"><span>Kein Warmwasser</span></label>
+            <label><input type="radio" name="Art" value="Abfluss verstopft"><span>Abfluss verstopft</span></label>
+            <label><input type="radio" name="Art" value="Etwas anderes"><span>Etwas anderes</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Fotos</legend>
+          <label class="sd-drop" id="sd-drop">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+            <strong>Foto machen oder auswählen</strong>
+            <span>Bis 6 Fotos</span>
+            <input type="file" id="sd-files" accept="image/*" multiple>
+          </label>
+          <ul class="sd-thumbs" id="sd-thumbs" aria-label="Ausgewählte Fotos"></ul>
+          <div id="sd-upload" hidden></div>
+          <p class="sd-count" id="sd-count" aria-live="polite"></p>
+        </fieldset>
+        <div class="fields">
+          <label>Name<input name="Name" autocomplete="name" required></label>
+          <label>Telefon<input name="Telefon" type="tel" autocomplete="tel" required></label>
+          <label class="full">Adresse<input name="Adresse" autocomplete="street-address" required></label>
+          <label class="full"><span>Was sehen Sie? <span class="opt">(freiwillig)</span></span><textarea name="Beschreibung" placeholder="z. B. Unter dem Lavabo tropft es seit gestern."></textarea></label>
+        </div>
+        <div class="send">
+          <button class="ts-button" type="submit">Schaden senden</button>
+          <button class="ts-button green" type="button" id="sd-wa">Per WhatsApp</button>
+        </div>
+        <div class="sd-done" id="sd-done" hidden><p id="sd-done-text"></p></div>
+        <p class="note">«Schaden senden» schickt Ihre Angaben und Fotos direkt an uns – über den Formulardienst FormSubmit. Eventuell bestätigen Sie kurz, dass Sie kein Roboter sind. Mehr dazu im <a href="#datenschutz">Datenschutz</a>.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="block boiler" id="boiler" aria-labelledby="h-boiler">
+    <div class="wrap">
+      <div>
+        <h2 id="h-boiler">Boiler entkalken: CHF 1.– pro Liter.*</h2>
+        <p class="lead" style="margin-block-start:1.1rem">Kalk frisst Strom und verkürzt die Lebensdauer Ihres Boilers. Wir entkalken ihn komplett – zu einem Preis, den Sie vorher kennen.</p>
+        <ul class="checklist">
+          <li>Boiler entleeren</li>
+          <li>Heizstäbe fachgerecht entkalken</li>
+          <li>Kessel gründlich reinigen & ausspülen</li>
+          <li>Dichtungen prüfen</li>
+          <li>Funktionskontrolle & Sicherheitsprüfung</li>
+        </ul>
+      </div>
+      <div class="calc">
+        <svg viewBox="0 0 220 360" role="img" aria-labelledby="boiler-t boiler-d" id="boiler-svg">
+          <title id="boiler-t">Boiler im Schnitt</title>
+          <desc id="boiler-d">Aufgeschnittener Boiler: Am Heizstab, an der Wand und am Boden sitzt Kalk. Beim Ziehen am Regler wird der Kalk entfernt.</desc>
+          <defs>
+            <linearGradient id="g-enamel" x1="0" x2="1">
+              <stop offset="0" stop-color="#c3cad2"/><stop offset=".28" stop-color="#ffffff"/><stop offset=".7" stop-color="#edf0f3"/><stop offset="1" stop-color="#b3bbc5"/>
+            </linearGradient>
+            <linearGradient id="g-wasser" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#7cb8ec"/><stop offset="1" stop-color="#2f6fae"/>
+            </linearGradient>
+            <clipPath id="b-clip"><rect id="b-clip-r" x="100" y="100" width="56" height="212" rx="12"/></clipPath>
+          </defs>
+          <!-- Füsse, Anschlüsse -->
+          <rect x="64" y="318" width="14" height="22" rx="2" fill="#8e99a6"/>
+          <rect x="142" y="318" width="14" height="22" rx="2" fill="#8e99a6"/>
+          <rect x="84" y="318" width="10" height="18" fill="var(--rl)"/>
+          <path d="M89 336 H10" stroke="var(--rl)" stroke-width="8" stroke-linecap="round"/>
+          <rect x="41" y="264" width="16" height="30" rx="3" fill="#c9d0d8" stroke="#8e99a6" stroke-width="1.5"/>
+          <rect x="25" y="270" width="16" height="18" rx="2" fill="#e5e9ee" stroke="#8e99a6" stroke-width="1.5"/>
+          <!-- Mantel -->
+          <rect id="b-body" x="55" y="100" width="110" height="220" rx="28" fill="url(#g-enamel)" stroke="#a9b2bc" stroke-width="1.5"/>
+          <g id="b-top">
+            <ellipse cx="110" cy="10" rx="48" ry="6" fill="#fff" opacity=".9"/>
+            <rect x="134" y="-16" width="10" height="18" fill="var(--vl)"/>
+            <path d="M139 -14 V-22 H214" stroke="var(--vl)" stroke-width="8" fill="none" stroke-linecap="round"/>
+            <rect x="60" y="40" width="36" height="24" rx="3" fill="#fff" stroke="#c4ccd5"/>
+            <text id="b-plate" x="78" y="56" text-anchor="middle">300 L</text>
+          </g>
+          <circle id="b-knob" cx="78" cy="240" r="9" fill="#1f2548" stroke="#c4ccd5" stroke-width="2"/>
+          <!-- Schnitt -->
+          <rect id="b-window" x="100" y="100" width="56" height="212" rx="12" fill="url(#g-wasser)"/>
+          <g clip-path="url(#b-clip)"><g transform="translate(100 0) scale(.757 1) translate(-92 0)">
+            <rect id="b-trueb" x="90" y="0" width="80" height="320" fill="#a8946a"/>
+            <path d="M92 272 H150 a7 7 0 0 1 0 14 H92" fill="none" stroke="#c4794a" stroke-width="6"/>
+            <g class="kalk" id="kalk-stab" fill="#e4d6b2" stroke="#bfa877" stroke-width="1.2">
+              <ellipse cx="99" cy="271" rx="7" ry="6"/><ellipse cx="111" cy="273" rx="8" ry="6.5"/><ellipse cx="124" cy="271" rx="7" ry="6"/>
+              <ellipse cx="137" cy="272" rx="8" ry="6"/><ellipse cx="152" cy="279" rx="7" ry="9"/>
+              <ellipse cx="101" cy="287" rx="8" ry="6"/><ellipse cx="115" cy="286" rx="7" ry="6"/><ellipse cx="129" cy="287" rx="8" ry="6.5"/><ellipse cx="142" cy="286" rx="6" ry="5"/>
+            </g>
+            <g class="kalk" id="kalk-wand" fill="#dccca2">
+              <ellipse cx="164" cy="292" rx="4" ry="8"/><ellipse cx="165" cy="258" rx="3" ry="6"/><ellipse cx="164" cy="226" rx="3" ry="5"/>
+              <circle cx="120" cy="246" r="2"/><circle cx="146" cy="222" r="1.6"/><circle cx="108" cy="214" r="1.8"/><circle cx="134" cy="300" r="2"/>
+            </g>
+            <g class="kalk" id="kalk-flocken" fill="#efe4c8">
+              <rect x="112" y="234" width="5" height="2.5" rx="1" transform="rotate(25 114 235)"/>
+              <rect x="142" y="250" width="4" height="2" rx="1" transform="rotate(-30 144 251)"/>
+              <rect x="126" y="206" width="5" height="2.5" rx="1" transform="rotate(10 128 207)"/>
+              <rect x="152" y="236" width="4" height="2" rx="1" transform="rotate(50 154 237)"/>
+              <rect x="102" y="252" width="4" height="2" rx="1" transform="rotate(-15 104 253)"/>
+            </g>
+            <path class="kalk" id="kalk-boden" d="M92 314 V302 q6 -7 13 -3 t13 -2 t13 -4 t13 3 t13 -3 t13 2 V314 Z" fill="#d6c59a" stroke="#bfa877" stroke-width="1.2"/>
+            <g id="b-bubbles" fill="none" stroke="rgba(255,255,255,.75)" stroke-width="1.5">
+              <circle cx="108" cy="300" r="2.5"/><circle cx="130" cy="296" r="2"/><circle cx="150" cy="302" r="3"/><circle cx="120" cy="290" r="1.8"/>
+            </g>
+          </g></g>
+          <rect id="b-frame" x="100" y="100" width="56" height="212" rx="12" fill="none" stroke="#7d8896" stroke-width="2" stroke-dasharray="5 3"/>
+        </svg>
+        <div>
+          <label for="liter">Ihr Boiler: <output class="liter" id="liter-out" for="liter">300</output> Liter</label>
+          <input type="range" id="liter" min="30" max="1000" step="10" value="300" aria-describedby="kalk-status">
+          <p class="kalk-status" id="kalk-status" aria-live="polite">Kalk im Boiler: 100 % – ziehen Sie am Regler, wir entkalken mit.</p>
+          <div class="kalk-meter" aria-hidden="true"><i id="kalk-bar"></i></div>
+          <p style="margin-block-start:1rem;color:var(--soft)">Preis Entkalkung*</p>
+          <p class="price"><output id="preis" for="liter">CHF 300.–</output></p>
+          <button type="button" class="kalk-reset" id="kalk-reset" hidden>Kalk nochmals zeigen</button>
+        </div>
+        <p class="small">* Arbeit pro Liter Boilerinhalt. Exklusive Verbrauchsmaterial (z. B. Dichtungen, Entkalkungsmittel, Ersatzteile), Entsorgung und Anfahrt (Wegpauschale).</p>
+        <div style="grid-column:1/-1"><a class="ts-button" href="#kontakt" id="boiler-cta" data-anliegen="Boiler-Entkalkung">Entkalkung anfragen</a></div>
+      </div>
+      <figure class="boiler-film">
+        <video controls playsinline preload="none" poster="video/boiler-entkalken.jpg" aria-describedby="film-text">
+          <source src="video/boiler-entkalken.mp4" type="video/mp4">
+          <a href="video/boiler-entkalken.mp4">Video «Warum Boiler entkalken?» herunterladen</a>
+        </video>
+        <figcaption>
+          <h3>Warum Boiler entkalken? Kurz erklärt.</h3>
+          <p id="film-text">In 45 Sekunden: wie sich Kalk im Boiler ablagert, warum er Strom frisst und die Lebensdauer verkürzt – und wie wir ihn entfernen. Mit Ton.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block entlueften" id="entlueften" aria-labelledby="h-entlueften">
+    <div class="wrap">
+      <figure class="boiler-film">
+        <video controls playsinline preload="none" poster="video/heizkoerper-entlueften.jpg" aria-describedby="film-text-luft">
+          <source src="video/heizkoerper-entlueften.mp4" type="video/mp4">
+          <a href="video/heizkoerper-entlueften.mp4">Video «Heizkörper entlüften» herunterladen</a>
+        </video>
+        <figcaption>
+          <h2 id="h-entlueften">Gluckert Ihr Heizkörper?</h2>
+          <p id="film-text-luft">In 42 Sekunden: woran Sie Luft im Heizkörper erkennen und wie Sie ihn selbst entlüften. Mit Ton.</p>
+          <p>Zu wenig Druck oder immer wieder Luft? Dann schauen wir es uns an.</p>
+          <a class="ts-button" href="#kontakt" data-anliegen="Heizkörper" style="margin-block-start:1.6rem">Hilfe anfragen</a>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block ablauf" id="ablauf" aria-labelledby="h-ablauf">
+    <div class="wrap">
+      <div class="block-head"><h2 id="h-ablauf">So einfach geht es.</h2></div>
+      <ol class="steps">
+        <li><span class="when">Melden</span><p>Anrufen, Rückruf wählen oder kurz schreiben – am besten mit Foto. Sie sprechen direkt mit dem, der die Arbeit macht.</p></li>
+        <li><span class="when">Offerte</span><p>Vor Ort klären wir die Ursache und nennen Ihnen den Preis, bevor wir anfangen.</p></li>
+        <li><span class="when">Erledigt</span><p>Fachgerechte Arbeit, aufgeräumter Arbeitsplatz und eine klare Rechnung.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block faq" id="faq" aria-labelledby="h-faq">
+    <div class="wrap">
+      <div class="block-head">
+        <h2 id="h-faq">Gut zu wissen.</h2>
+        <p class="lead">Kurze Antworten auf das, was Kundinnen und Kunden uns am häufigsten fragen.</p>
+      </div>
+      <div>
+        <details><summary>Wie oft sollte ein Boiler entkalkt werden?</summary><p>Als Faustregel alle 2 bis 5 Jahre – je nach Wasserhärte und Verbrauch. Hat Ihr Boiler länger als sonst, um aufzuheizen, oder hören Sie Knistern, ist es Zeit.</p></details>
+        <details><summary>Was kostet eine Boiler-Entkalkung?</summary><p>CHF 1.– pro Liter Boilerinhalt für die Arbeit. Ein 300-Liter-Boiler kostet also CHF 300.–, dazu Verbrauchsmaterial, Entsorgung und Anfahrt. Den genauen Betrag nennen wir Ihnen vorab.</p></details>
+        <details><summary>Wann wissen Sie, was die Reparatur kostet?</summary><p>Bevor wir anfangen. Wir schauen uns das Problem an, erklären die Ursache und nennen Ihnen den Preis. Ändert sich etwas, fragen wir zuerst.</p></details>
+        <details><summary>Arbeiten Sie auch für Verwaltungen und Hauswarte?</summary><p>Ja. Wir vereinbaren den Termin direkt mit Mieter oder Hauswart und schicken nach jedem Einsatz einen Rapport mit Fotos.</p></details>
+        <details><summary>In welchen Gemeinden sind Sie unterwegs?</summary><p>Von Embrach aus im Zürcher Unterland und in der Stadt Zürich. Für andere Orte fragen Sie einfach an.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block kontakt" id="kontakt" aria-labelledby="h-kontakt">
+    <div class="wrap">
+      <div>
+        <h2 id="h-kontakt">Melden Sie sich – so, wie es Ihnen passt.</h2>
+        <p class="lead">Am schnellsten per Telefon. Oder Sie füllen das Formular aus und wählen, wann wir Sie zurückrufen.</p>
+        <div class="big-actions">
+          <a class="ts-button" href="tel:+41762683999"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>076 268 39 99 anrufen</a>
+          <a class="ts-button green" href="https://wa.me/41762683999?text=Gr%C3%BCezi%20Balci%20Haustechnik%2C%20ich%20habe%20eine%20Anfrage%3A%20">WhatsApp schreiben</a>
+        </div>
+        <dl class="contact-list">
+          <div><dt>E-Mail</dt><dd><a href="mailto:info@balcihaustechnik.ch">info@balcihaustechnik.ch</a></dd></div>
+          <div><dt>Büro</dt><dd>Hintergass 13, 8424 Embrach<br><span style="color:var(--muted-on-dark);font-weight:400">Kein Ladengeschäft – Besuch nur nach Vereinbarung</span></dd></div>
+          <div><dt>Region</dt><dd>Zürcher Unterland und Stadt Zürich</dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/balcihaustechnik/">@balcihaustechnik</a></dd></div>
+        </dl>
+      </div>
+      <form class="anfrage" id="anfrage" novalidate>
+        <fieldset>
+          <legend>Worum geht es?</legend>
+          <div class="pick pick-grid" id="f-anliegen">
+            <label><input type="radio" name="anliegen" value="Neue Heizung (Wärmepumpe)" checked><span>Neue Heizung</span></label>
+            <label><input type="radio" name="anliegen" value="Reparatur Sanitär / Heizung"><span>Reparatur</span></label>
+            <label><input type="radio" name="anliegen" value="Badsanierung"><span>Badsanierung</span></label>
+            <label><input type="radio" name="anliegen" value="Heizkörper"><span>Heizkörper</span></label>
+            <label><input type="radio" name="anliegen" value="Boiler-Entkalkung"><span>Boiler entkalken</span></label>
+            <label><input type="radio" name="anliegen" value="Etwas anderes"><span>Etwas anderes</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Wann dürfen wir Sie anrufen?</legend>
+          <div class="pick rr-days" id="rr-days">
+            <label><input type="radio" name="tag" value="" checked><span>So bald<small>wie möglich</small></span></label>
+          </div>
+          <div class="pick rr-times" id="rr-times" hidden></div>
+        </fieldset>
+        <div class="fields">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Telefon<input name="telefon" type="tel" autocomplete="tel" required></label>
+          <label class="full"><span>Ort <span class="opt">(freiwillig)</span></span><input name="ort" autocomplete="address-level2"></label>
+          <label class="full"><span>Nachricht <span class="opt">(freiwillig)</span></span><textarea name="text" id="f-text"></textarea></label>
+        </div>
+        <p class="summary" id="summary" aria-live="polite"></p>
+        <div class="send">
+          <button class="ts-button" type="submit">Anfrage senden</button>
+          <button class="ts-button green" type="button" id="f-wa">Per WhatsApp</button>
+        </div>
+        <div class="done" id="done" hidden>
+          <p><strong>Fast geschafft:</strong> Senden Sie die vorbereitete E-Mail ab. Wir melden uns bei Ihnen.</p>
+          <p id="ics-wrap" hidden><a href="#" id="rr-ics" download="rueckruf-balci.ics">Rückruf in meinen Kalender eintragen</a></p>
+        </div>
+        <p class="note">„Anfrage senden“ öffnet Ihr E-Mail-Programm mit der fertigen Nachricht an info@balcihaustechnik.ch. Wir verwenden Ihre Angaben nur für Ihre Anfrage.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h2>Balci Haustechnik</h2>
+      <p>© 2026 Balci Haustechnik · Embrach</p>
+      <p><a href="https://www.instagram.com/balcihaustechnik/">Instagram</a></p>
+    </div>
+    <div id="impressum">
+      <h2>Impressum</h2>
+      <p>Balci Haustechnik<br>Inhaber: Abdullah Balci<br>Hintergass 13<br>8424 Embrach ZH, Schweiz<br>Telefon: 076 268 39 99<br>E-Mail: info@balcihaustechnik.ch</p>
+    </div>
+    <div id="datenschutz">
+      <h2>Datenschutz</h2>
+      <p>Diese Website speichert keine Daten und verwendet keine Cookies oder Tracking. Wenn Sie uns per E-Mail, WhatsApp oder Telefon kontaktieren, verwenden wir Ihre Angaben nur zur Bearbeitung Ihrer Anfrage und geben sie nicht weiter. Schadensmeldungen mit Fotos werden über den Formulardienst FormSubmit (Devro LABS) per E-Mail an uns weitergeleitet; der Dienst speichert die Angaben bis zu 30 Tage, die Fotos nicht. Zum Schutz vor Spam kann dabei Google reCAPTCHA eingesetzt werden. Die Schriften werden direkt von dieser Website geladen, nicht von Google. Auskunft und Löschung: info@balcihaustechnik.ch.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="callbar" id="callbar">
+  <a class="ts-button" href="tel:+41762683999">Anrufen</a>
+  <a class="ts-button green" href="https://wa.me/41762683999?text=Gr%C3%BCezi%20Balci%20Haustechnik%2C%20ich%20habe%20eine%20Anfrage%3A%20">WhatsApp</a>
+</div>
+
+<script>
+(() => {
+  const hero = document.getElementById('anlage');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+
+  const WA = 'https://wa.me/41762683999?text=';
+  const form = document.getElementById('anfrage');
+
+  /* Kacheln und Knöpfe wählen das Anliegen im Formular vor */
+  const setAnliegen = v => { const r = form.querySelector(`input[name=anliegen][value="${v}"]`); if (r) { r.checked = true; show(); } };
+  document.querySelectorAll('[data-anliegen]').forEach(a => a.addEventListener('click', () => setAnliegen(a.dataset.anliegen)));
+
+  /* Boiler calculator: size follows the litres, dragging removes the limescale */
+  const liter = document.getElementById('liter'), out = document.getElementById('liter-out'), preis = document.getElementById('preis');
+  const bsvg = document.getElementById('boiler-svg');
+  const bBody = document.getElementById('b-body'), bTop = document.getElementById('b-top'), bKnob = document.getElementById('b-knob');
+  const bWin = ['b-window', 'b-frame', 'b-clip-r'].map(id => document.getElementById(id));
+  const bPlate = document.getElementById('b-plate');
+  const kalk = [...bsvg.querySelectorAll('.kalk')], trueb = document.getElementById('b-trueb');
+  const kStatus = document.getElementById('kalk-status'), kBar = document.getElementById('kalk-bar'), kReset = document.getElementById('kalk-reset');
+  const fmt = n => n.toLocaleString('de-CH');
+  let clean = 0, lastL = +liter.value, lastStep = -1;
+  function drawBoiler(l) {
+    const h = 200 + (l - 30) / 970 * 100, top = 320 - h;
+    bBody.setAttribute('y', top); bBody.setAttribute('height', h);
+    bTop.setAttribute('transform', `translate(0 ${top})`);
+    bKnob.setAttribute('transform', `translate(0 ${(top - 100) * .35})`);
+    bWin.forEach(r => { r.setAttribute('y', top + 26); r.setAttribute('height', 312 - (top + 26)); });
+    bPlate.textContent = `${fmt(l)} L`;
+  }
+  function drawKalk() {
+    const k = 1 - clean;
+    kalk.forEach(g => { g.style.opacity = k.toFixed(3); g.style.transform = `scale(${(.6 + .4 * k).toFixed(3)})`; });
+    trueb.style.opacity = (.32 * k).toFixed(3);
+    kBar.style.transform = `scaleX(${k.toFixed(3)})`;
+    const done = clean >= 1;
+    bsvg.classList.toggle('clean', done);
+    kReset.hidden = !done;
+    const step = done ? 4 : Math.floor(clean * 4);
+    if (step !== lastStep) {
+      lastStep = step;
+      kStatus.classList.toggle('done', done);
+      kStatus.textContent = done
+        ? 'Sauber. Ohne Kalk braucht der Boiler weniger Strom.'
+        : `Kalk im Boiler: ${Math.round(k * 100)} % – ziehen Sie am Regler, wir entkalken mit.`;
+    }
+  }
+  function calc() {
+    const l = +liter.value;
+    clean = Math.min(1, clean + Math.abs(l - lastL) / 500);
+    lastL = l;
+    out.value = fmt(l);
+    preis.value = `CHF ${fmt(l)}.–`;
+    drawBoiler(l); drawKalk();
+  }
+  liter.addEventListener('input', calc);
+  kReset.addEventListener('click', () => { clean = 0; lastStep = -1; drawKalk(); liter.focus(); });
+  drawBoiler(+liter.value); drawKalk();
+
+  document.getElementById('boiler-cta').addEventListener('click', () => {
+    const t = document.getElementById('f-text');
+    if (!t.value) t.value = `Boiler mit ca. ${liter.value} Liter entkalken.`;
+  });
+
+  /* Ein Formular: Anliegen, Rückrufzeit, Kontakt */
+  const RR = { days: 10, times: ['08:00', '09:00', '10:00', '11:00', '13:30', '14:30', '15:30', '16:30'], minutes: 15, mail: 'info@balcihaustechnik.ch' };
+  const daysEl = document.getElementById('rr-days'), timesEl = document.getElementById('rr-times');
+  const sum = document.getElementById('summary'), done = document.getElementById('done'), ics = document.getElementById('rr-ics'), icsWrap = document.getElementById('ics-wrap');
+  const wd = new Intl.DateTimeFormat('de-CH', { weekday: 'short' }), dm = new Intl.DateTimeFormat('de-CH', { day: 'numeric', month: 'numeric' });
+  const long = new Intl.DateTimeFormat('de-CH', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+  const pad = n => String(n).padStart(2, '0');
+  const iso = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+    /* Feiertage Kanton Zürich */
+    const holidays = y => {
+      const a = y % 19, b = Math.floor(y / 100), c = y % 100, e = (19 * a + b - Math.floor(b / 4) - Math.floor((b - Math.floor((b + 8) / 25) + 1) / 3) + 15) % 30;
+      const l = (32 + 2 * (b % 4) + 2 * Math.floor(c / 4) - e - c % 4) % 7, m = Math.floor((a + 11 * e + 22 * l) / 451);
+      const easter = new Date(y, Math.floor((e + l - 7 * m + 114) / 31) - 1, (e + l - 7 * m + 114) % 31 + 1, 12);
+      const off = k => { const x = new Date(easter); x.setDate(x.getDate() + k); return iso(x); };
+      return new Set([`${y}-01-01`, `${y}-01-02`, off(-2), off(1), `${y}-05-01`, off(39), off(50), `${y}-08-01`, `${y}-12-25`, `${y}-12-26`]);
+    };
+    const d = new Date(); d.setHours(12, 0, 0, 0);
+    let n = 0;
+    while (n < RR.days) {
+      d.setDate(d.getDate() + 1);
+      if (d.getDay() === 0 || d.getDay() === 6 || holidays(d.getFullYear()).has(iso(d))) continue;
+      daysEl.insertAdjacentHTML('beforeend', `<label><input type="radio" name="tag" value="${iso(d)}"><span>${wd.format(d).replace('.', '')}<small>${dm.format(d)}</small></span></label>`);
+      n++;
+    }
+    RR.times.forEach((t, i) => timesEl.insertAdjacentHTML('beforeend', `<label><input type="radio" name="zeit" value="${t}"${i === 2 ? ' checked' : ''}><span>${t}</span></label>`));
+
+    /* Zürcher Ortszeit → UTC */
+    const zurich = (dateStr, time) => {
+      const [y, m, dd] = dateStr.split('-').map(Number), [h, mi] = time.split(':').map(Number);
+      const guess = Date.UTC(y, m - 1, dd, h, mi);
+      const parts = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Zurich', hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }).formatToParts(new Date(guess)).map(p => [p.type, p.value]));
+      const shown = Date.UTC(+parts.year, +parts.month - 1, +parts.day, +parts.hour, +parts.minute);
+      return new Date(guess - (shown - guess));
+    };
+    const stamp = dt => dt.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+    const pick = () => {
+    const f = new FormData(form);
+    const tag = f.get('tag'), zeit = f.get('zeit') || RR.times[2];
+    const r = { anliegen: f.get('anliegen'), name: (f.get('name') || '').trim(), tel: (f.get('telefon') || '').trim(), ort: (f.get('ort') || '').trim(), text: (f.get('text') || '').trim(), tag };
+    if (tag) {
+      const [y, m, dd] = tag.split('-').map(Number);
+      r.start = zurich(tag, zeit); r.end = new Date(r.start.getTime() + RR.minutes * 60000);
+      r.when = `${long.format(new Date(y, m - 1, dd, 12))}, ${zeit} Uhr`;
+    } else r.when = 'so bald wie möglich';
+    return r;
+  };
+  function show() {
+    const p = pick();
+    timesEl.hidden = !p.tag;
+    sum.innerHTML = `${p.anliegen} · Rückruf: <b>${p.when}</b>`;
+  }
+  form.addEventListener('change', show); show();
+
+  const message = p => `Anliegen: ${p.anliegen}\nRückruf: ${p.when}\nName: ${p.name}\nTelefon: ${p.tel}\nOrt: ${p.ort || '–'}` + (p.text ? `\n\n${p.text}` : '');
+  form.addEventListener('submit', ev => {
+    ev.preventDefault();
+    if (!form.reportValidity()) return;
+    const p = pick();
+    let body = message(p);
+    if (p.tag) {
+      const cal = 'https://calendar.google.com/calendar/render?action=TEMPLATE'
+        + '&text=' + encodeURIComponent(`Rückruf ${p.name} – ${p.tel}`)
+        + '&dates=' + stamp(p.start) + '/' + stamp(p.end)
+        + '&details=' + encodeURIComponent(`Telefon: ${p.tel}\nAnliegen: ${p.anliegen}` + (p.text ? `\n${p.text}` : ''));
+      body += `\n\nIn den Kalender eintragen (Google Kalender):\n${cal}`;
+      const icsText = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Balci Haustechnik//Rueckruf//DE', 'BEGIN:VEVENT',
+        `UID:${stamp(p.start)}-${Math.random().toString(36).slice(2)}@balcihaustechnik.ch`, `DTSTAMP:${stamp(new Date())}`,
+        `DTSTART:${stamp(p.start)}`, `DTEND:${stamp(p.end)}`, 'SUMMARY:Rückruf von Balci Haustechnik',
+        'DESCRIPTION:Balci Haustechnik ruft Sie an (076 268 39 99).', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+      ics.href = URL.createObjectURL(new Blob([icsText], { type: 'text/calendar' }));
+    }
+    icsWrap.hidden = !p.tag;
+    done.hidden = false;
+    const subject = `Anfrage: ${p.anliegen}` + (p.tag ? ` – Rückruf ${p.when}` : '');
+    location.href = `mailto:${RR.mail}?subject=` + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  });
+  document.getElementById('f-wa').addEventListener('click', () => {
+    if (!form.reportValidity()) return;
+    window.open(WA + encodeURIComponent('Grüezi Balci Haustechnik, ich habe eine Anfrage.\n' + message(pick())), '_blank', 'noopener');
+  });
+
+  /* Schaden melden: Fotos wählen, verkleinern, teilen */
+  (() => {
+    const sf = document.getElementById('schaden-form');
+    const input = document.getElementById('sd-files'), drop = document.getElementById('sd-drop');
+    const thumbs = document.getElementById('sd-thumbs'), count = document.getElementById('sd-count');
+    const doneBox = document.getElementById('sd-done'), doneText = document.getElementById('sd-done-text');
+    const MAX = 6, EDGE = 1600;
+    let photos = [];
+    const shrink = async file => {
+      try {
+        const bmp = await createImageBitmap(file, { imageOrientation: 'from-image' });
+        const k = Math.min(1, EDGE / Math.max(bmp.width, bmp.height));
+        const c = document.createElement('canvas');
+        c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
+        c.getContext('2d').drawImage(bmp, 0, 0, c.width, c.height);
+        const blob = await new Promise(r => c.toBlob(r, 'image/jpeg', .82));
+        return new File([blob], `schaden-${photos.length + 1}.jpg`, { type: 'image/jpeg' });
+      } catch { return file; }
+    };
+    const render = () => {
+      thumbs.innerHTML = '';
+      photos.forEach((f, i) => {
+        const li = document.createElement('li');
+        const img = new Image(); img.alt = `Foto ${i + 1}`; img.src = URL.createObjectURL(f);
+        const del = document.createElement('button'); del.type = 'button'; del.textContent = '×'; del.setAttribute('aria-label', `Foto ${i + 1} entfernen`);
+        del.addEventListener('click', () => { photos.splice(i, 1); render(); });
+        li.append(img, del); thumbs.append(li);
+      });
+      count.textContent = photos.length ? `${photos.length} ${photos.length === 1 ? 'Foto' : 'Fotos'} ausgewählt${photos.length >= MAX ? ' (Maximum)' : ''}` : '';
+    };
+    const add = async files => {
+      for (const f of [...files].filter(f => f.type.startsWith('image/'))) {
+        if (photos.length >= MAX) break;
+        photos.push(await shrink(f)); render();
+      }
+    };
+    input.addEventListener('change', async () => { await add(input.files); input.value = ''; });
+    ['dragenter', 'dragover'].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.add('over'); }));
+    ['dragleave', 'drop'].forEach(t => drop.addEventListener(t, () => drop.classList.remove('over')));
+    drop.addEventListener('drop', e => { e.preventDefault(); add(e.dataTransfer.files); });
+
+    const text = () => {
+      const f = new FormData(sf), v = k => (f.get(k) || '').trim();
+      return `Schaden: ${v('Art')}\nName: ${v('Name')}\nTelefon: ${v('Telefon')}\nAdresse: ${v('Adresse')}`
+        + (v('Beschreibung') ? `\n\n${v('Beschreibung')}` : '') + `\n\nFotos: ${photos.length}`;
+    };
+    const done = msg => { doneText.textContent = msg; doneBox.hidden = false; };
+    if (new URLSearchParams(location.search).has('gesendet')) {
+      done('Danke! Ihre Schadensmeldung ist bei uns angekommen. Wir melden uns bei Ihnen.');
+      requestAnimationFrame(() => document.getElementById('schaden').scrollIntoView());
+    }
+    /* Fotos zusammen unter 10 MB halten (Grenze des Formulardienstes) */
+    const LIMIT = 9.5e6;
+    const fit = async () => {
+      let q = .82, edge = EDGE;
+      while (photos.reduce((n, f) => n + f.size, 0) > LIMIT && edge > 700) {
+        edge = Math.round(edge * .8); q = Math.max(.6, q - .06);
+        photos = await Promise.all(photos.map(async (f, i) => {
+          const bmp = await createImageBitmap(f);
+          const k = Math.min(1, edge / Math.max(bmp.width, bmp.height)), c = document.createElement('canvas');
+          c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
+          c.getContext('2d').drawImage(bmp, 0, 0, c.width, c.height);
+          return new File([await new Promise(r => c.toBlob(r, 'image/jpeg', q))], `schaden-${i + 1}.jpg`, { type: 'image/jpeg' });
+        }));
+      }
+    };
+    const upload = document.getElementById('sd-upload');
+    sf.addEventListener('submit', async ev => {
+      ev.preventDefault();
+      if (!sf.reportValidity()) return;
+      const btn = sf.querySelector('button[type=submit]');
+      btn.disabled = true; btn.textContent = 'Wird gesendet …';
+      try { await fit(); } catch {}
+      upload.innerHTML = '';
+      photos.forEach((f, i) => {
+        const inp = document.createElement('input');
+        inp.type = 'file'; inp.name = `Foto ${i + 1}`;
+        const dt = new DataTransfer(); dt.items.add(f); inp.files = dt.files;
+        upload.append(inp);
+      });
+      const f = new FormData(sf);
+      sf.elements._subject.value = `Schaden: ${f.get('Art')} – ${(f.get('Name') || '').trim()}`;
+      sf.elements._next.value = location.origin + location.pathname + '?gesendet=1#schaden';
+      HTMLFormElement.prototype.submit.call(sf);
+    });
+    addEventListener('pageshow', () => { const btn = sf.querySelector('button[type=submit]'); btn.disabled = false; btn.textContent = 'Schaden senden'; });
+    document.getElementById('sd-wa').addEventListener('click', () => {
+      if (!sf.reportValidity()) return;
+      window.open(WA + encodeURIComponent('Grüezi Balci Haustechnik, ich möchte einen Schaden melden.\n' + text()), '_blank', 'noopener');
+      if (photos.length) done('WhatsApp ist offen. Bitte hängen Sie dort die Fotos an (Büroklammer oder Kamera-Symbol).');
+    });
+  })();
+
+  /* Mobile call bar after the opening */
+  const callbar = document.getElementById('callbar');
+  new IntersectionObserver(([e]) => callbar.classList.toggle('show', !e.isIntersecting), { threshold: 0 }).observe(hero);
+})();
+
+  /* ---------- Haus: jedes Teil erklären ---------- */
+  (() => {
+    const TIPS = {
+      wp: ['Wärmepumpe', 'Steht draussen und holt Wärme aus der Aussenluft. Vorlauf (rot) und Rücklauf (blau) führen durch die Hauswand in den Keller.', 'Aufstellen und anschliessen – und später Service und Störungsbehebung.'],
+      steuerung: ['Regler', 'Steuert die ganze Anlage: wann das Haus geheizt und wann Warmwasser bereitet wird. Fühler melden ihm die Temperaturen.', 'Anschliessen und einstellen.'],
+      hydraulik: ['Umschaltventil und Pumpe', 'Das Umschaltventil im Vorlauf schickt die Wärme entweder in den Boiler oder zu Puffer und Heizung. Im Rücklauf halten Schmutzfänger, Umwälzpumpe und Rückschlagventil das Wasser sauber in Bewegung.', 'Ventile, Pumpe und Leitungen montieren, füllen und entlüften.'],
+      ag: ['Ausdehnungsgefäss', 'Heizwasser dehnt sich beim Erwärmen aus. Das Gefäss fängt diesen Druck auf, das Manometer zeigt den Druck der Anlage.', 'Montieren, Druck einstellen und prüfen.'],
+      boiler: ['Boiler', 'Die Heizschlange unten erwärmt das Trinkwasser mit der Wärme der Wärmepumpe. Ein Elektroeinsatz hilft bei Bedarf.', 'Anschliessen – und später entkalken für CHF 1.– pro Liter Arbeit.'],
+      sanitaer: ['Sicherheitsgruppe und Zirkulation', 'Kaltwasser (grün) kommt über Absperrung, Rückschlagventil und Sicherheitsventil in den Boiler. Oben geht das Warmwasser hinaus. Die Zirkulationspumpe holt es zurück, damit es an Lavabo und Dusche schnell warm ist.', 'Boiler mit Sicherheitsgruppe und Zirkulation anschliessen.'],
+      puffer: ['Pufferspeicher', 'Speichert Heizwasser, damit Wärme bereitsteht, wenn das Haus sie braucht. Auch er hat einen Elektroeinsatz und oben ein Sicherheitsventil.', 'Aufstellen und anschliessen.'],
+      gruppe: ['Heizgruppe', 'Pumpe und Mischventil schicken das Wasser mit der richtigen Temperatur zu den Heizkörpern. Mit Absperrungen, Rückschlagventil und Thermometern.', 'Montieren und den Heizkreis einregulieren.'],
+      wasser: ['Wasseranschluss', 'Hier kommt das Trinkwasser ins Haus: Hauptabsperrung, Wasserzähler und Filter. Von hier geht das Kaltwasser zum Boiler, in die Küche und ins Bad.', 'Die Leitungen ab dem Anschluss verlegen und anschliessen.'],
+      schacht: ['Steigschacht', 'Hier gehen die Leitungen in die Stockwerke: Vorlauf und Rücklauf der Heizung, Warmwasser, Zirkulation und Kaltwasser.', 'Leitungen verlegen und auf Dichtheit prüfen.'],
+    };
+    const bild = document.querySelector('.haus-bild'), tip = document.getElementById('haus-tip');
+    const hots = [...document.querySelectorAll('#haus-svg .hot')];
+    let pinned = null;
+    const show = (h, x, y) => {
+      const [t, w, we] = TIPS[h.dataset.tip];
+      tip.querySelector('strong').textContent = t; tip.querySelector('.was').textContent = w;
+      const p = tip.querySelector('.we'); p.textContent = '';
+      if (we) { const b = document.createElement('b'); b.textContent = 'Das machen wir: '; p.append(b, we); }
+      hots.forEach(o => o.classList.toggle('on', o === h));
+      tip.hidden = false;
+      const r = bild.getBoundingClientRect(), hb = h.getBoundingClientRect();
+      if (x == null) { x = hb.left + hb.width / 2; y = hb.top + hb.height / 2; }
+      const tw = tip.offsetWidth, th = tip.offsetHeight;
+      let left = x - r.left + 18, top = y - r.top + 18;
+      if (left + tw > r.width) left = x - r.left - tw - 18;
+      left = Math.max(4, Math.min(left, r.width - tw - 4));
+      if (top + th > r.height) top = y - r.top - th - 18;
+      tip.style.left = left + 'px'; tip.style.top = Math.max(4, top) + 'px';
+    };
+    const hide = () => { tip.hidden = true; hots.forEach(o => o.classList.remove('on')); pinned = null; };
+    hots.forEach(h => {
+      h.addEventListener('pointermove', e => { if (e.pointerType === 'mouse' && (!pinned || pinned === h)) show(h, e.clientX, e.clientY); });
+      h.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse' && !pinned) hide(); });
+      h.addEventListener('click', e => { e.stopPropagation(); if (pinned === h) { hide(); return; } pinned = h; show(h, e.clientX, e.clientY); });
+      h.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); h.dispatchEvent(new MouseEvent('click')); } });
+      h.addEventListener('focus', () => { if (!pinned) show(h); });
+      h.addEventListener('blur', () => { if (!pinned) hide(); });
+    });
+    document.addEventListener('click', e => { if (pinned && !bild.contains(e.target)) hide(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !tip.hidden) hide(); });
+  })();
+  /* ---------- Haus: Zimmer ein- und ausschalten ---------- */
+  (() => {
+    const svg = document.getElementById('haus-svg'), status = document.getElementById('haus-status');
+    const btns = [...document.querySelectorAll('.haus-zimmer button')];
+    let touched = false;
+    const set = (key, on) => {
+      svg.querySelectorAll(`[data-room="${key}"]`).forEach(n => n.classList.toggle('an', on));
+      const b = btns.find(b => b.dataset.room === key);
+      b.setAttribute('aria-pressed', on); b.querySelector('small').textContent = on ? 'warm' : 'aus';
+      svg.classList.toggle('ruhe', !btns.some(b => b.getAttribute('aria-pressed') === 'true'));
+    };
+    const toggle = key => {
+      touched = true;
+      const b = btns.find(b => b.dataset.room === key), on = b.getAttribute('aria-pressed') !== 'true';
+      set(key, on);
+      const name = b.firstChild.textContent;
+      status.textContent = svg.classList.contains('ruhe') ? 'Alle Heizkörper sind zu. Es fliesst kein Heizwasser mehr durchs Haus.'
+        : on ? `${name}: Ventil offen, der Heizkörper wird warm.` : `${name}: Ventil zu, die anderen Zimmer bleiben warm.`.replace('die anderen Zimmer bleiben warm', btns.filter(x => x.getAttribute('aria-pressed') === 'true').length === 1 ? 'ein Zimmer bleibt warm' : 'die anderen bleiben warm');
+    };
+    btns.forEach(b => b.addEventListener('click', () => toggle(b.dataset.room)));
+    svg.querySelectorAll('.zimmer').forEach(z => z.addEventListener('click', () => toggle(z.dataset.room)));
+    // the heat arrives floor by floor the first time the house is seen
+    const order = ['wohn', 'kueche', 'schlaf', 'bad'];
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) { order.forEach(k => set(k, true)); return; }
+    const io = new IntersectionObserver(([e]) => {
+      if (!e.isIntersecting) return;
+      io.disconnect();
+      order.forEach((k, i) => setTimeout(() => { if (!touched) set(k, true); }, 500 + i * 650));
+      setTimeout(() => { if (touched) btns.forEach(b => set(b.dataset.room, b.getAttribute('aria-pressed') === 'true')); }, 3200);
+    }, { threshold: .3 });
+    io.observe(svg);
+  })();
+</script>
+</body>
+</html>
